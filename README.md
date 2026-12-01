@@ -4,8 +4,6 @@ A collection of 3D-printable tactile abacus designs supporting accessible mathem
 
 This repository brings together the original 23-digit abacus design by **Takumi Okamoto** and the 4×9 counting abacus and 13-column abacus contributions by **Michael Ryan Hunsaker, M.Ed., Ph.D.** The separate attributions and licensing for these contributions are recorded in the [LICENSE](LICENSE) file.
 
-[日本語版README](README_jp.md) | [Thingiverse](https://www.thingiverse.com/thing:7402750) | [MakerWorld](https://makerworld.com/ja/models/3242916-opentactileabacus-ver-2026#profileId-3674481)
-
 ## Product Images
 
 ### 23-Digit Abacus
