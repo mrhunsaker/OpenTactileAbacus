@@ -1,6 +1,6 @@
 # OpenTactileAbacus
 
-A 3D-printable abacus designed for visually impaired users.
+A collection of 3D-printable tactile abacus designs supporting accessible mathematics instruction, including learners who are blind or visually impaired and students developing foundational number sense.
 
 [日本語版README](README_jp.md) | [Thingiverse](https://www.thingiverse.com/thing:7402750) | [MakerWorld](https://makerworld.com/ja/models/3242916-opentactileabacus-ver-2026#profileId-3674481)
 
@@ -11,43 +11,44 @@ A 3D-printable abacus designed for visually impaired users.
 <img src="image_for_readme/23digits.png" alt="Completed 23-digit abacus" width="400">
 <img src="image_for_readme/23digits_print.png" alt="Printed 23-digit abacus" width="400">
 
+## Available Models
+
+This project includes designs for different stages of tactile numeracy and abacus instruction. The models are intended to provide an instructional progression rather than require every learner to begin with a traditional soroban layout.
+
+### 23-Digit Abacus
+
+The 23-digit model is a tactile place-value abacus for representing numbers and performing calculations by touch. Its bead arrangement follows the familiar soroban convention: four lower beads represent one each, and an upper bead represents five.
+
+### 4×9 Simplified Counting Abacus
+
+The 4×9 model is intended for students who need an abacus as a concrete counting tool but may not yet be ready to use a five-value bead. It uses four rows of nine beads, with **every bead representing one**.
+
+#### Why Start with a Simplified 1-Value Abacus?
+
+A simplified, single-value abacus provides a concrete starting point for students in special education and learners with mathematical learning disabilities. Before learners can use calculation shortcuts, they need secure one-to-one correspondence: moving one bead should match one spoken number and one unit of quantity. With every bead representing one, what the learner sees and feels corresponds directly to the count.
+
+On a standard soroban or Cranmer-style abacus, each column combines four lower beads worth one each with an upper bead worth five. For students still developing subitizing, unitizing, or benchmark-number skills, the change from one-value beads to a five-value bead can introduce an additional abstraction. The 4×9 design removes that mixed-value demand and reduces cognitive load, allowing learners to focus on counting, tracking quantities, coordinating fine-motor movements, and understanding one-to-one correspondence.
+
+The uniform-value layout also supports early work with comparing quantities and simple addition and subtraction. Learners can move beads one at a time and experience quantities increasing or decreasing in a consistent way. It offers a tactile bridge toward place value and more advanced abacus strategies without requiring the five-bead convention at the outset.
+
+Once a learner understands five as a group of five ones, a standard soroban can be introduced. At that stage, the upper five-bead is easier to understand as an efficient representation of a quantity the learner already knows, rather than as an unfamiliar value introduced before the underlying quantity is secure.
+
+### 13-Column Cranmer-Style Abacus
+
+The 13-column model is designed as a tactile analog to the Cranmer abacus, a format widely used by people who are blind or visually impaired. Its thirteen columns provide a compact place-value workspace for tactile number representation and calculation.
+
+The Cranmer-style layout uses the conventional bead values within each column: four lower beads represent one each, and the upper bead represents five. This gives users a familiar tactile arrangement for working with place value and arithmetic. The 13-column version extends the project's model range beyond the 23-digit design and is intended for users who want a Cranmer-like form factor.
+
 ## Features
 
 - **Tactile-Optimized Design**: Beads and frame designed for fingertip operation by visually impaired users
-- **Print-in-Place Model**: The frame and beads are printed together, so the beads do not need to be installed separately
-- **Split Frame**: Print the left and right frame sections and join their dovetail connectors to complete the abacus
+- **Multiple Learning Pathways**: Includes a single-value counting design as well as traditional five-and-one bead layouts
+- **Print-in-Place Model**: Where supported by the model, the frame and beads are printed together, so the beads do not need to be installed separately
 - **3D-Printable**: Compatible with standard 3D printers
 
 ## File Structure
 
-```
-├── README.md              # English README (this file)
-├── README_jp.md           # Japanese README
-├── 3mf/
-│   └── 23digits_abacus.3mf          # 23-digit abacus (3MF format)
-├── autodesk_fusion/
-│   ├── 23digits_abacus.f3z          # Source file (Fusion 360)
-│   └── 23digits_abacus.step         # Exchange CAD file (STEP format)
-└── stl/
-    ├── 23digits_abacus_left.stl     # Left section of the 23-digit abacus (STL format)
-    └── 23digits_abacus_right.stl    # Right section of the 23-digit abacus (STL format)
-```
-
-## Available Models
-
-### 23-Digit Abacus
-
-- **3MF File (Recommended)**: `3mf/23digits_abacus.3mf`
-- **STL Files**:
-  - `stl/23digits_abacus_left.stl`
-  - `stl/23digits_abacus_right.stl`
-
-### Source Files
-
-Fusion 360 source files are provided for customization and improvement:
-
-- `autodesk_fusion/23digits_abacus.f3z`
-- `autodesk_fusion/23digits_abacus.step`
+The repository contains printable model files, source CAD files, and README images. Refer to the model-specific folders and filenames in the repository for the available formats and variants.
 
 ## Print Specifications
 
@@ -71,52 +72,39 @@ Fusion 360 source files are provided for customization and improvement:
 - **Layer Height**: 0.2 mm
 - **Infill**: 15–20%
 - **Supports**: May be required (refer to the layout and settings in the 3MF file)
-- **Print Time**:
-  - 23-digit version: Approximately 12 hours (one build plate)
-- **Filament Usage**:
-  - 23-digit version: Approximately 280 g
+- **Print Time and Filament Usage**: Vary by model and printer; consult the individual model files and slicer estimates
 - **Material**: PLA recommended (ABS and PETG are also supported)
 
-Print time and filament usage are estimates based on the Bambu Lab X1 Carbon.
+Print time and filament usage are estimates and depend on the selected model, printer, and slicer settings.
 
 ### Post-Processing
 
 1. Carefully remove the support material.
-2. Insert a flat-head screwdriver with an approximately 3 mm-wide tip into the hole at the bottom of each bead. Move the bead back and forth several times to break the bonds formed during printing.
+2. For print-in-place bead models, insert a flat-head screwdriver with an approximately 3 mm-wide tip into the hole at the bottom of each bead. Move the bead back and forth several times to break the bonds formed during printing.
 
    <img src="image_for_readme/assembly.jpg" alt="Using a flat-head screwdriver in the hole at the bottom of a bead to release print bonds" width="400">
 
 3. Check that each bead moves along its rod.
 4. If a bead is tight, move it back and forth repeatedly to wear in the sliding surfaces. If it remains tight, lightly sand the rod.
-5. Make sure all beads move smoothly and provide comfortable tactile operation for visually impaired users.
+5. Make sure all beads move smoothly and provide comfortable tactile operation.
 
 > **Caution**: Work carefully and do not apply excessive force, as the screwdriver could damage the printed parts or cause injury.
-
-## Assembly Instructions
-
-### Using the 3MF File (Recommended)
-
-1. Open `3mf/23digits_abacus.3mf` in Bambu Studio and print the left and right sections.
-2. Follow the post-processing instructions above to remove supports and release the beads.
-3. Join the dovetail connectors on the left and right sections.
-4. Confirm that every bead moves smoothly.
-
-### Using the STL Files
-
-1. Import `stl/23digits_abacus_left.stl` and `stl/23digits_abacus_right.stl` into your slicer.
-2. If you use Bambu Studio, set **Slice gap closing radius** (`slice_closing_radius`) to `0.02 mm`.
-3. Set an appropriate orientation and supports, then print both sections.
-4. Follow the post-processing instructions above to remove supports and release the beads.
-5. Join the dovetail connectors on the left and right sections.
-6. Confirm that every bead moves smoothly and adjust as needed.
 
 ## Usage
 
 ### Basic Operation
 
-1. Five-value bead (upper bead): Each bead represents 5.
-2. One-value beads (lower beads): Each bead represents 1, with four beads per digit representing values up to 4.
-3. Move the beads with your fingertips to represent numbers and perform calculations.
+For the standard five-and-one layout:
+
+1. **Five-value bead (upper bead)**: Each upper bead represents 5.
+2. **One-value beads (lower beads)**: Each lower bead represents 1; four lower beads are provided per column.
+3. Move beads toward or away from the reckoning bar according to the model's operating convention to represent numbers and perform calculations.
+
+For the simplified 4×9 counting layout:
+
+1. **Every bead represents 1**.
+2. Move one bead at a time while counting aloud or matching the bead movement to another counting activity.
+3. Use the rows to organize counts, compare quantities, and practice simple addition or subtraction.
 
 ## Contributions and Improvements
 
@@ -134,13 +122,12 @@ Contributions to this project are welcome:
     - Surface textures that improve tactile identification
     - Better assembly methods
     - Expanded educational guides
-
 - **Discussions**: Exchange information through GitHub Discussions
 - **Email**: takumi1988okamoto@gmail.com
 
 ## Credits
 
-This project was created to support the education of visually impaired people and promote numeracy learning.
+This project was created to support accessible mathematics education, tactile numeracy learning, and the education of visually impaired people.
 
 We hope it contributes to a more accessible society.
 
@@ -155,9 +142,8 @@ This work is licensed under the Creative Commons Attribution 4.0 International L
 
 © 2025–2026 Takumi Okamoto
 
-See the [LICENSE](LICENSE) file for details.
-Please also read the [Disclaimer](DISCLAIMER.md) before use.
+See the [LICENSE](LICENSE) file for details. Please also read the [Disclaimer](DISCLAIMER.md) before use.
 
 ---
 
-**We hope this project makes a meaningful contribution to the learning and daily lives of visually impaired people.**
+**We hope this project makes a meaningful contribution to the learning and daily lives of people who are blind or visually impaired, as well as students developing foundational numeracy skills.**
