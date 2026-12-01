@@ -9,7 +9,17 @@ A collection of 3D-printable tactile abacus designs supporting accessible mathem
 ### 23-Digit Abacus
 
 <img src="image_for_readme/23digits.png" alt="Completed 23-digit abacus" width="400">
-<img src="image_for_readme/23digits_print.png" alt="Printed 23-digit abacus" width="400">
+<img src="image_for_readme/23digits_print.png" alt="3D-printed 23-digit abacus" width="400">
+
+### 4×9 Simplified Counting Abacus
+
+<img src="image_for_readme/9x4_abacus.png" alt="Completed 4 by 9 simplified counting abacus" width="400">
+<img src="image_for_readme/9x4_print.png" alt="3D-printed 4 by 9 simplified counting abacus" width="400">
+
+### 13-Column Cranmer-Style Abacus
+
+<img src="image_for_readme/13digits_abacus.png" alt="Completed 13-column Cranmer-style abacus" width="400">
+<img src="image_for_readme/13digits_print.png" alt="3D-printed 13-column Cranmer-style abacus" width="400">
 
 ## Available Models
 
@@ -48,7 +58,41 @@ The Cranmer-style layout uses the conventional bead values within each column: f
 
 ## File Structure
 
-The repository contains printable model files, source CAD files, and README images. Refer to the model-specific folders and filenames in the repository for the available formats and variants.
+The repository is organized as follows:
+
+```text
+OpenTactileAbacus/
+├── 3mf/
+│   ├── 13digits_abacus.3mf
+│   ├── 23digits_abacus.3mf
+│   └── 9x4_abacus.3mf
+├── LICENSE
+├── README.md
+├── autodesk_fusion/
+│   ├── 13digits_abacus.f3z
+│   ├── 13digits_abacus.step
+│   ├── 23digits_abacus.f3z
+│   ├── 23digits_abacus.step
+│   ├── 9x4_abacus.f3z
+│   └── 9x4_abacus.step
+├── image_for_readme/
+│   ├── 13digits_abacus.png
+│   ├── 13digits_print.png
+│   ├── 23digits.png
+│   ├── 23digits_print.png
+│   ├── 9x4_abacus.png
+│   ├── 9x4_print.png
+│   └── assembly.jpg
+└── stl/
+    ├── 23digits_abacus_left.stl
+    └── 23digits_abacus_right.stl
+```
+
+**Directory contents:**
+- `3mf/`: Slicer-ready 3MF projects for all three abacus models.
+- `autodesk_fusion/`: Editable Fusion 360 archives (`.f3z`) and neutral STEP exports (`.step`) for all three models.
+- `image_for_readme/`: Model renders, print images, and the bead-release assembly photo used in this README.
+- `stl/`: STL mesh files for the left and right components of the 23-digit model.
 
 ## Print Specifications
 
