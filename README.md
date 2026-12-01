@@ -2,6 +2,8 @@
 
 A collection of 3D-printable tactile abacus designs supporting accessible mathematics instruction, including learners who are blind or visually impaired and students developing foundational number sense.
 
+This repository brings together the original 23-digit abacus design by **Takumi Okamoto** and the 4×9 counting abacus and 13-column abacus contributions by **Michael Ryan Hunsaker, M.Ed., Ph.D.** The separate attributions and licensing for these contributions are recorded in the [LICENSE](LICENSE) file.
+
 [日本語版README](README_jp.md) | [Thingiverse](https://www.thingiverse.com/thing:7402750) | [MakerWorld](https://makerworld.com/ja/models/3242916-opentactileabacus-ver-2026#profileId-3674481)
 
 ## Product Images
@@ -84,15 +86,17 @@ OpenTactileAbacus/
 │   ├── 9x4_print.png
 │   └── assembly.jpg
 └── stl/
+    ├── 13digits_abacus.stl
     ├── 23digits_abacus_left.stl
-    └── 23digits_abacus_right.stl
+    ├── 23digits_abacus_right.stl
+    └── 9x4_abacus.stl
 ```
 
 **Directory contents:**
 - `3mf/`: Slicer-ready 3MF projects for all three abacus models.
 - `autodesk_fusion/`: Editable Fusion 360 archives (`.f3z`) and neutral STEP exports (`.step`) for all three models.
 - `image_for_readme/`: Model renders, print images, and the bead-release assembly photo used in this README.
-- `stl/`: STL mesh files for the left and right components of the 23-digit model.
+- `stl/`: STL mesh files for the 13-column and 4×9 models, plus the left and right components of the 23-digit model.
 
 ## Print Specifications
 
@@ -169,11 +173,14 @@ Contributions to this project are welcome:
 - **Discussions**: Exchange information through GitHub Discussions
 - **Email**: takumi1988okamoto@gmail.com
 
-## Credits
+## Credits and Authorship
 
-This project was created to support accessible mathematics education, tactile numeracy learning, and the education of visually impaired people.
+- **Original 23-digit abacus design:** Takumi Okamoto.
+- **4×9 simplified counting abacus and 13-column abacus designs/contributions:** Michael Ryan Hunsaker, M.Ed., Ph.D.
 
-We hope it contributes to a more accessible society.
+The repository contains work by both contributors. Please preserve the applicable attribution when sharing or adapting files. The [LICENSE](LICENSE) file identifies the respective copyright attribution and applies the Creative Commons Attribution 4.0 International License (CC BY 4.0) to the described contributions.
+
+This project supports accessible mathematics education, tactile numeracy learning, and the education of people who are blind or visually impaired.
 
 ## Related Links
 
@@ -182,11 +189,7 @@ We hope it contributes to a more accessible society.
 
 ## License
 
-This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
-
-© 2025–2026 Takumi Okamoto
-
-See the [LICENSE](LICENSE) file for details. Please also read the [Disclaimer](DISCLAIMER.md) before use.
+The repository includes contributions attributed separately to Takumi Okamoto and Michael Ryan Hunsaker, M.Ed., Ph.D. The [LICENSE](LICENSE) file records those attributions and the applicable Creative Commons Attribution 4.0 International License (CC BY 4.0). When reusing or adapting material, identify the specific contribution used, credit its listed author, link to the license, and indicate any changes.
 
 ---
 
