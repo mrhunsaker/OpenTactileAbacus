@@ -169,7 +169,6 @@ Contributions to this project are welcome:
     - Better assembly methods
     - Expanded educational guides
 - **Discussions**: Exchange information through GitHub Discussions
-- **Email**: takumi1988okamoto@gmail.com
 
 ## Credits and Authorship
 
@@ -179,11 +178,6 @@ Contributions to this project are welcome:
 The repository contains work by both contributors. Please preserve the applicable attribution when sharing or adapting files. The [LICENSE](LICENSE) file identifies the respective copyright attribution and applies the Creative Commons Attribution 4.0 International License (CC BY 4.0) to the described contributions.
 
 This project supports accessible mathematics education, tactile numeracy learning, and the education of people who are blind or visually impaired.
-
-## Related Links
-
-- [Thingiverse](https://www.thingiverse.com/thing:7402750)
-- [MakerWorld](https://makerworld.com/ja/models/3242916-opentactileabacus-ver-2026#profileId-3674481)
 
 ## License
 
