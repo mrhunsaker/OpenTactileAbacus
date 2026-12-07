@@ -16,25 +16,25 @@ After completing this lesson, you will be able to
 
 ## Setting Numbers
 
-As with many other specialized tools, the abacus has a special language of its own. To enter a number on the abacus, you do not use the word write; instead you set a number. To erase or remove a number, use the word dear. For instance, to add $7$ on a particular column, you'll be told, "Set $7$." To subtract $7$, you'll be told, "Clear $7$." Adding is the mathematical process, whereas setting is the operation performed on each column of the abacus to accomplish the addition. For example, consider the addition of $5$ plus $3$, which equals $8$. In order to add $3$ to $5$, you set three beads on the abacus. Adding refers to the mathematical process, whereas setting means moving the beads.
+As with many other specialized tools, the abacus has a special language of its own. To enter a number on the abacus, you do not use the word write; instead you set a number. To erase or remove a number, use the word dear. For instance, to add 7 on a particular column, you'll be told, "Set 7." To subtract 7, you'll be told, "Clear 7." Adding is the mathematical process, whereas setting is the operation performed on each column of the abacus to accomplish the addition. For example, consider the addition of 5 plus 3, which equals 8. In order to add 3 to 5, you set three beads on the abacus. Adding refers to the mathematical process, whereas setting means moving the beads.
 
-Occasionally it will be necessary to add or to subtract the number $1$ from the column immediately to the left of that upon which you are working. You will refer to this operation as "Set $1$ left" or "Clear $1$ left." "Set $1$ left" simply means to add the digit 1 on the column immediately left of that upon which you are working. "Clear $1$ left" simply means to subtract the digit $1$ from the column immediately left of that upon which you are working. If you are told, "Clear $4$ and set $1$ left," remove $4$ from the column upon which you are working, and set the digit $1$ on the column immediately to the left. If you are asked, "Clear $1$ left and set $6$," remove $1$ from the column immediately to the left of that upon which you are working, and enter $6$ on the column upon which you are working.
+Occasionally it will be necessary to add or to subtract the number 1 from the column immediately to the left of that upon which you are working. You will refer to this operation as "Set 1 left" or "Clear 1 left." "Set 1 left" simply means to add the digit 1 on the column immediately left of that upon which you are working. "Clear 1 left" simply means to subtract the digit 1 from the column immediately left of that upon which you are working. If you are told, "Clear 4 and set 1 left," remove 4 from the column upon which you are working, and set the digit 1 on the column immediately to the left. If you are asked, "Clear 1 left and set 6," remove 1 from the column immediately to the left of that upon which you are working, and enter 6 on the column upon which you are working.
 
-The beads are used to represent numbers. They take on value when moved toward the bar and lose value when moved away from it. On each column it is possible to show the digits from zero to nine. However, only one digit can be shown on a given column at one time. Each bead below the separation bar has a value of one. The single bead above the bar has a value of five. When all of the beads on a column are moved away from the bar, that column either contains the digit $0$, or it is not being used in the problem and therefore has no value. The single bead above the separation bar, which stands for the digit $5$, takes on value when moved down toward the separation bar. It loses its value when moved up away from the separation bar. The four beads below the separation bar each stand for the digit $1$. They take on value when moved up toward the separation bar. They lose their value when moved down away from the separation bar.
+The beads are used to represent numbers. They take on value when moved toward the bar and lose value when moved away from it. On each column it is possible to show the digits from zero to nine. However, only one digit can be shown on a given column at one time. Each bead below the separation bar has a value of one. The single bead above the bar has a value of five. When all of the beads on a column are moved away from the bar, that column either contains the digit 0, or it is not being used in the problem and therefore has no value. The single bead above the separation bar, which stands for the digit 5, takes on value when moved down toward the separation bar. It loses its value when moved up away from the separation bar. The four beads below the separation bar each stand for the digit 1. They take on value when moved up toward the separation bar. They lose their value when moved down away from the separation bar.
 
-Generally, numbers should be set and cleared with the right hand. All of the beads below the bar are set with the right thumb and are cleared with the right index finger. The beads above the bar are set and cleared with the right index finger. The index finger of the left hand should always trail the right hand. This will help you keep your place on the proper column and will help to set $1$ left or to clear $1$ left. As you learn to operate the abacus, take special care to use the correct finger motions. This will help you attain the greatest possible speed.
+Generally, numbers should be set and cleared with the right hand. All of the beads below the bar are set with the right thumb and are cleared with the right index finger. The beads above the bar are set and cleared with the right index finger. The index finger of the left hand should always trail the right hand. This will help you keep your place on the proper column and will help to set 1 left or to clear 1 left. As you learn to operate the abacus, take special care to use the correct finger motions. This will help you attain the greatest possible speed.
 
-Now see how to set and clear the digits from $0$ to $9$: To set and clear $0$, do not change the pattern of beads. All the beads above and below the separation bar should remain away from the separation bar.
+Now see how to set and clear the digits from 0 to 9: To set and clear 0, do not change the pattern of beads. All the beads above and below the separation bar should remain away from the separation bar.
 
-- To set $1$, slide one of the lower beads on the far right column up toward the bar with the right thumb. Clear $1$ by sliding this lower bead down with the right index finger.
-- To set the number $2$, slide two lower beads on the far right column up to the bar with the right thumb in a single motion. Clear the number $2$ with the right index finger by sliding those two lower beads on the far right column down away from the bar.
-- To set $3$, push three lower beads up to the bar with the right thumb. Clear $3$ with the index finger by moving those three lower beads down.
-- To set $4$, slide all four lower beads up to the bar with the thumb. Clear $4$ by sliding those four lower beads down with the index finger.
-- Set $5$ with the right index finger by sliding the single upper bead on the far right column down toward the bar. Clear $5$ with the index finger by moving that upper bead up away from the bar.
-- To set $6$, use the index finger to move the upper bead down toward the separation bar. Move one lower bead on the same column up with the thumb; $5$ plus $1$ is $6$. To clear $6$, move the five bead up with the index finger. Then slide this same finger down across the bar, and move the one lower bead down away from the bar.
-- To set $7$, set the five bead with the index finger, and then set two lower beads with the thumb; $5$ plus $2$ is $7$. Clear $7$ by clearing the five bead above the bar with the right index finger. Then move down across the bar and clear the two beads below the bar with the same index finger.
-- To set $8$, first set the five bead with the index finger and set $3$ with the thumb. Clear $8$ by sliding the five bead up and the three lower beads down, all with the index finger.
-- To set $9$, move all of the beads on the column as close to the bar as possible by sliding the five bead down with the index finger and all four lower beads up with the thumb. Clear $9$ by clearing the five bead and clearing the four lower beads. With practice, the digits $6$, $7$, $8$, and $9$ can be set with a single pinching motion. That is, while the index finger is setting the upper five bead, the thumb will be setting the lower beads.
+- To set 1, slide one of the lower beads on the far right column up toward the bar with the right thumb. Clear 1 by sliding this lower bead down with the right index finger.
+- To set the number 2, slide two lower beads on the far right column up to the bar with the right thumb in a single motion. Clear the number 2 with the right index finger by sliding those two lower beads on the far right column down away from the bar.
+- To set 3, push three lower beads up to the bar with the right thumb. Clear 3 with the index finger by moving those three lower beads down.
+- To set 4, slide all four lower beads up to the bar with the thumb. Clear 4 by sliding those four lower beads down with the index finger.
+- Set 5 with the right index finger by sliding the single upper bead on the far right column down toward the bar. Clear 5 with the index finger by moving that upper bead up away from the bar.
+- To set 6, use the index finger to move the upper bead down toward the separation bar. Move one lower bead on the same column up with the thumb; 5 plus 1 is 6. To clear 6, move the five bead up with the index finger. Then slide this same finger down across the bar, and move the one lower bead down away from the bar.
+- To set 7, set the five bead with the index finger, and then set two lower beads with the thumb; 5 plus 2 is 7. Clear 7 by clearing the five bead above the bar with the right index finger. Then move down across the bar and clear the two beads below the bar with the same index finger.
+- To set 8, first set the five bead with the index finger and set 3 with the thumb. Clear 8 by sliding the five bead up and the three lower beads down, all with the index finger.
+- To set 9, move all of the beads on the column as close to the bar as possible by sliding the five bead down with the index finger and all four lower beads up with the thumb. Clear 9 by clearing the five bead and clearing the four lower beads. With practice, the digits 6, 7, 8, and 9 can be set with a single pinching motion. That is, while the index finger is setting the upper five bead, the thumb will be setting the lower beads.
 
 When working with whole numbers, the column to the extreme right end of the abacus is the units column. The next column to its left is the tens column. Then comes the hundreds column, followed by a unit mark or comma that separates the hundreds from the thousands column. Proceeding leftward, you have the thousands, the ten thousands, and the hundred thousands columns. Another comma follows. Then comes the millions column, and so forth, up to the trillions column, which is found on the thirteenth column to the extreme left end of the abacus.
 
@@ -42,9 +42,9 @@ Unit marks are the short, vertical lines found on the separation bar and also at
 
 ## Unit marks are used as commas or, when necessary, as decimal points.
 
-One column is needed to set a one-digit number, two columns to set a two-digit number, five columns for a five-digit number, ten columns for a ten-digit number, and so on. For example, the number $284$ consists of three digits: $2$, $8$, and $4$. So the three far-right columns are needed to set this number. To do so, set the number $2$ on the hundreds column (i.e., the third column from the right end), which is known as column 3. Set $8$ on the tens column (i.e., the second column from the right end), also known as column 2. Set $4$ on the units column (i.e., the far right column of the abacus), which is also called column 1. Numbers are always set from left to right. Therefore, anticipate the number of columns needed to set or add a number before you begin.
+One column is needed to set a one-digit number, two columns to set a two-digit number, five columns for a five-digit number, ten columns for a ten-digit number, and so on. For example, the number 284 consists of three digits: 2, 8, and 4. So the three far-right columns are needed to set this number. To do so, set the number 2 on the hundreds column (i.e., the third column from the right end), which is known as column 3. Set 8 on the tens column (i.e., the second column from the right end), also known as column 2. Set 4 on the units column (i.e., the far right column of the abacus), which is also called column 1. Numbers are always set from left to right. Therefore, anticipate the number of columns needed to set or add a number before you begin.
 
-Try setting the number $13,507$. It contains five digits; therefore, it requires five columns to set it. Locate column 5, and set $1$ on this column. Set $3$ on column 4, followed by a unit mark. Set $5$ on column 3, $0$ on column 2, and $7$ on column 1. When setting or adding $0$, no change in the arrangement of the beads is made on that particular column.
+Try setting the number 13,507. It contains five digits; therefore, it requires five columns to set it. Locate column 5, and set 1 on this column. Set 3 on column 4, followed by a unit mark. Set 5 on column 3, 0 on column 2, and 7 on column 1. When setting or adding 0, no change in the arrangement of the beads is made on that particular column.
 
 ## Reading Numbers
 
@@ -54,26 +54,26 @@ Practice setting and reading many numbers. For instance, try setting and reading
 
 Try, for example, setting and reading these numbers.
 
-- $7$
-- $1,067$
-- $294$
-- $300$
-- $9,405$
-- $83$
-- $246,813$
-- $40$
-- $4$
-- $7,923$
-- $81,045$
-- $579,108$
-- $226$
-- $3,336$
-- $200,963$
-- $10$
-- $7,248,019$
-- $34,826,120$
-- $509$
-- $85,003$
+- 7
+- 1,067
+- 294
+- 300
+- 9,405
+- 83
+- 246,813
+- 40
+- 4
+- 7,923
+- 81,045
+- 579,108
+- 226
+- 3,336
+- 200,963
+- 10
+- 7,248,019
+- 34,826,120
+- 509
+- 85,003
 
 It is important to set and read numbers accurately and quickly; otherwise the abacus will be of little value to you. Once you can set and read numbers accurately and quickly, you are ready to proceed to addition.
 
