@@ -9,6 +9,7 @@ build-dir = "book"
 create-missing = true
 
 [output.html]
+mathjax-support = true
 default-theme = "light"
 preferred-dark-theme = "navy"
 smart-punctuation = true
