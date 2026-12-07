@@ -13,4 +13,4 @@
 
 - [Advanced operations](./abacus-ii.md)
 
-[Source, attribution, and future curriculum](./source-and-development.md)
+
