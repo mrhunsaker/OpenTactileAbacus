@@ -51,6 +51,7 @@ The Cranmer-style layout uses the conventional bead values within each column: f
 
 ## Features
 
+- **Protective Lids**: All newly made abacus models include protective lids to help prevent bead and frame damage from backpacks, bumps, and the rough handling that can occur when children transport them.
 - **Tactile-Optimized Design**: Beads and frame designed for fingertip operation by visually impaired users
 - **Multiple Learning Pathways**: Includes a single-value counting design as well as traditional five-and-one bead layouts
 - **Print-in-Place Model**: Where supported by the model, the frame and beads are printed together, so the beads do not need to be installed separately
