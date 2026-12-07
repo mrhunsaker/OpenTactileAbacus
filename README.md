@@ -153,6 +153,16 @@ For the simplified 4×9 counting layout:
 2. Move one bead at a time while counting aloud or matching the bead movement to another counting activity.
 3. Use the rows to organize counts, compare quantities, and practice simple addition or subtraction.
 
+## Learning Guide (mdBook)
+
+The instructional guide is maintained in [`my-book/src`](my-book/src/). It currently provides a curriculum map for Abacus I and Abacus II and is intended to be expanded with original lessons and activities.
+
+- **Published book:** [OpenTactileAbacus Learning Guide](https://mrhunsaker.github.io/OpenTactileAbacus/)
+- **Build locally:** Install [mdBook](https://rust-lang.github.io/mdBook/), then run `cd my-book && mdbook serve`.
+- **Publishing:** A GitHub Actions workflow builds `my-book` and deploys it to GitHub Pages when changes are pushed to the default `main` branch or manually triggered. Set the repository's Pages source to **GitHub Actions** if it is not already configured.
+
+See [the source and development note](my-book/src/source-and-development.md) for attribution and licensing boundaries around the Hadley course material.
+
 ## Contributions and Improvements
 
 Contributions to this project are welcome:
