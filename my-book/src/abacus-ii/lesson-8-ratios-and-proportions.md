@@ -6,7 +6,8 @@ You will interpret ratios, express equivalent ratios, solve proportions, and con
 
 ## Ratios
 
-> **Note:** Keep the order of a ratio consistent with the quantities named. A ratio of 2 red items to 3 blue items is 2:3; reversing the order describes a different comparison.
+> [!NOTE]
+> Keep the order of a ratio consistent with the quantities named. A ratio of 2 red items to 3 blue items is 2:3; reversing the order describes a different comparison.
 
 A ratio compares quantities. The ratio 2:3 can describe two parts of one quantity for every three parts of another. Order matters: a ratio of boys to girls is not the same comparison as girls to boys.
 
