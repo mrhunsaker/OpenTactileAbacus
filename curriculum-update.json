@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.0.0",
+  "document_type": "curriculum_reorganization_and_reconstruction_manifest",
+  "repository": "mrhunsaker/OpenTactileAbacus",
+  "branch": "curriculum-logical-sequence",
+  "base_branch": "main",
+  "purpose": "Preserve the curriculum review decisions, proposed sequence, file mappings, additions, assessment rules, and implementation requirements so the reorganization can be reconstructed or audited.",
+  "design_principles": [
+    "Order content by mathematical prerequisites and conceptual dependencies.",
+    "Teach addition and subtraction as related place-value operations before multiplication and division.",
+    "Teach multiplication before division and make their inverse relationship explicit.",
+    "Teach whole-number operations before extending the same place-value structure to decimals.",
+    "Teach fraction equivalence and simplification before fraction operations.",
+    "Teach powers and squares before square-root extraction.",
+    "Treat subtracting a larger number from a smaller number as signed-number arithmetic, not an isolated bead trick.",
+    "Teach mathematical meaning alongside Cranmer abacus bead procedures.",
+    "Include estimation, verification, error analysis, and accessible tactile/verbal practice throughout.",
+    "Place each unit pre-test before instruction and each unit test after instruction."
+  ],
+  "diagnosed_weaknesses": [
+    {
+      "id": "W1",
+      "area": "Addition/subtraction sequencing",
+      "problem": "Subtraction was separated from addition by the entire multiplication unit even though both operations share place-value structure and complement reasoning.",
+      "resolution": "Teach addition and subtraction together in Unit 2."
+    },
+    {
+      "id": "W2",
+      "area": "Prerequisite coverage",
+      "problem": "Place value, number composition, regrouping, and complements were not clearly established as explicit foundations.",
+      "resolution": "Expand the foundations unit and explicitly teach five-complements and ten-complements."
+    },
+    {
+      "id": "W3",
+      "area": "Multiplication/division relationship",
+      "problem": "Division did not have a clearly identified bridge from multiplication facts, inverse operations, and quotient estimation.",
+      "resolution": "Add multiplication/division fact families, quotient estimation, remainder interpretation, and inverse-operation checks before division algorithms."
+    },
+    {
+      "id": "W4",
+      "area": "Fragmented decimal arithmetic",
+      "problem": "Decimal addition, subtraction, multiplication, and division were distributed across operation units.",
+      "resolution": "Consolidate decimal arithmetic into a dedicated unit after whole-number operations."
+    },
+    {
+      "id": "W5",
+      "area": "Fraction prerequisites",
+      "problem": "Fraction operations appeared without a clearly staged foundation in equivalent fractions, simplification, common denominators, and magnitude.",
+      "resolution": "Add fraction foundations before the existing fraction-operation lessons."
+    },
+    {
+      "id": "W6",
+      "area": "Signed numbers",
+      "problem": "Subtracting a larger number from a smaller number appeared as an isolated late topic.",
+      "resolution": "Place it in a signed-number unit with negative values, number-line direction, and practical contexts."
+    },
+    {
+      "id": "W7",
+      "area": "Roots prerequisites",
+      "problem": "Square-root extraction was not preceded by an explicit progression through squares, square numbers, and estimation.",
+      "resolution": "Add powers/squares and perfect-square recognition before root extraction."
+    },
+    {
+      "id": "W8",
+      "area": "Procedural emphasis",
+      "problem": "The curriculum emphasized bead movements more clearly than conceptual justification, estimation, verification, and error analysis.",
+      "resolution": "Standardize lesson structure and embed mathematical explanation and checking in each unit."
+    },
+    {
+      "id": "W9",
+      "area": "Assessment sequencing",
+      "problem": "Unit pre-tests were listed after instructional lessons.",
+      "resolution": "Move pre-tests to the beginning of their units and add cumulative checkpoints."
+    },
+    {
+      "id": "W10",
+      "area": "Ambiguous combined topics",
+      "problem": "Some titles combine decimals with a 'series of numbers' without defining whether the series content is repeated operations, sequences, or series.",
+      "resolution": "Audit the source content and separate the series topic if it is mathematically distinct."
+    }
+  ],
+  "target_units": [
+    {
+      "number": 1,
+      "title": "Abacus Foundations and Number Sense",
+      "objectives": [
+        "Use abacus terminology accurately.",
+        "Set, clear, and read numbers.",
+        "Explain place value and number composition.",
+        "Compare counting strategies with place-value bead operations.",
+        "Recognize five-complements and ten-complements."
+      ],
+      "lesson_sequence": [
+        "Counting methods and why place-value strategies scale",
+        "Abacus structure, terminology, hand positions, setting, clearing, and reading",
+        "Place value, zero placeholders, number composition, and expanded notation",
+        "Five-complements and ten-complements",
+        "Number sense, estimation, and tactile/verbal checking routines"
+      ],
+      "existing_files": [
+        "my-book/src/pre-unit-1/counting-method.md",
+        "my-book/src/lessons/lesson-01-setting-reading-adding-numbers.md"
+      ],
+      "new_files": [
+        "my-book/src/foundations/place-value-and-number-composition.md",
+        "my-book/src/foundations/five-and-ten-complements.md",
+        "my-book/src/foundations/estimation-and-checking.md"
+      ],
+      "assessment_id": "foundations"
+    },
+    {
+      "number": 2,
+      "title": "Addition and Subtraction of Whole Numbers",
+      "objectives": [
+        "Add and subtract single- and multi-digit whole numbers.",
+        "Choose direct or indirect methods based on available beads.",
+        "Explain complements and regrouping.",
+        "Estimate and verify sums and differences."
+      ],
+      "lesson_sequence": [
+        "Direct and indirect addition",
+        "Multi-digit addition",
+        "Direct subtraction",
+        "Indirect subtraction, complements, and regrouping",
+        "Multi-digit subtraction",
+        "Mixed addition/subtraction and inverse-operation checking"
+      ],
+      "existing_files": [
+        "my-book/src/lessons/lesson-02-indirect-addition.md",
+        "my-book/src/lessons/lesson-03-adding-multi-digit-numbers.md",
+        "my-book/src/lessons/lesson-09-subtracting-whole-numbers.md"
+      ],
+      "new_files": [
+        "my-book/src/lessons/lesson-16-subtraction-complements-and-regrouping.md",
+        "my-book/src/lessons/lesson-17-mixed-addition-subtraction-and-checking.md"
+      ],
+      "assessment_id": "whole-number-addition-subtraction"
+    },
+    {
+      "number": 3,
+      "title": "Multiplication of Whole Numbers",
+      "objectives": [
+        "Use multiplication facts and fact families.",
+        "Apply multiplication properties strategically.",
+        "Multiply whole numbers with increasingly large factors.",
+        "Estimate and verify products."
+      ],
+      "lesson_sequence": [
+        "Multiplication meaning, facts, and properties",
+        "Multiplying whole numbers",
+        "Multipliers with two or more digits",
+        "Multiplying any number of digits",
+        "Product estimation and checking"
+      ],
+      "existing_files": [
+        "my-book/src/lessons/lesson-05-multiplying-whole-numbers.md",
+        "my-book/src/lessons/lesson-06-multi-digit-multipliers.md",
+        "my-book/src/lessons/lesson-07-multiplying-any-number-of-digits.md"
+      ],
+      "new_files": [
+        "my-book/src/lessons/lesson-18-multiplication-facts-and-properties.md",
+        "my-book/src/lessons/lesson-19-estimating-and-checking-products.md"
+      ],
+      "assessment_id": "whole-number-multiplication"
+    },
+    {
+      "number": 4,
+      "title": "Division of Whole Numbers",
+      "objectives": [
+        "Connect division with multiplication.",
+        "Estimate quotients.",
+        "Perform short and long division.",
+        "Interpret and verify remainders.",
+        "Use trial divisors and correction procedures accurately."
+      ],
+      "lesson_sequence": [
+        "Division meaning, fact families, and quotient estimation",
+        "Short division and remainders",
+        "Long division",
+        "Trial divisor and upward correction",
+        "Downward correction and zeros",
+        "Checking division with multiplication"
+      ],
+      "existing_files": [
+        "my-book/src/lessons/lesson-11-short-division-and-remainders.md",
+        "my-book/src/lessons/lesson-12-long-division.md",
+        "my-book/src/lessons/lesson-13-trial-divisor-and-upward-correction.md",
+        "my-book/src/lessons/lesson-14-downward-correction-and-zeros.md"
+      ],
+      "new_files": [
+        "my-book/src/lessons/lesson-20-division-facts-and-quotient-estimation.md",
+        "my-book/src/lessons/lesson-21-interpreting-and-checking-remainders.md"
+      ],
+      "assessment_id": "whole-number-division"
+    },
+    {
+      "number": 5,
+      "title": "Decimal Arithmetic and Money",
+      "objectives": [
+        "Explain decimal place value and align decimal quantities.",
+        "Add, subtract, multiply, and divide decimals.",
+        "Apply decimal arithmetic to money and measurement.",
+        "Estimate and verify decimal results."
+      ],
+      "lesson_sequence": [
+        "Decimal place value and alignment",
+        "Adding decimals",
+        "Subtracting decimals",
+        "Multiplying decimals",
+        "Dividing decimals",
+        "Money and practical decimal applications"
+      ],
+      "existing_files": [
+        "my-book/src/lessons/lesson-04-adding-decimals.md",
+        "my-book/src/lessons/lesson-10-subtracting-decimals.md",
+        "my-book/src/lessons/lesson-08-multiplying-decimals-and-series.md",
+        "my-book/src/lessons/lesson-15-dividing-decimals-and-series.md"
+      ],
+      "new_files": [
+        "my-book/src/lessons/lesson-22-decimal-place-value-and-alignment.md",
+        "my-book/src/lessons/lesson-23-estimating-and-checking-decimal-results.md"
+      ],
+      "assessment_id": "decimal-arithmetic"
+    },
+    {
+      "number": 6,
+      "title": "Fractions",
+      "objectives": [
+        "Interpret fractions as quantities.",
+        "Generate equivalent fractions and simplify.",
+        "Compare fraction magnitudes.",
+        "Find common denominators.",
+        "Perform all four fraction operations."
+      ],
+      "lesson_sequence": [
+        "Fraction meaning, equivalence, and simplification",
+        "Comparing fractions and common denominators",
+        "Adding and subtracting fractions",
+        "Multiplying and dividing fractions",
+        "Estimating and checking fraction results"
+      ],
+      "existing_files": [
+        "my-book/src/abacus-ii/lesson-1-adding-and-subtracting-fractions.md",
+        "my-book/src/abacus-ii/lesson-2-multiplying-and-dividing-fractions.md"
+      ],
+      "new_files": [
+        "my-book/src/abacus-ii/lesson-6-fraction-foundations-equivalence-and-simplification.md",
+        "my-book/src/abacus-ii/lesson-7-comparing-fractions-and-common-denominators.md"
+      ],
+      "assessment_id": "fractions"
+    },
+    {
+      "number": 7,
+      "title": "Ratios, Percentages, and Measurement",
+      "objectives": [
+        "Connect fractions, decimals, and percentages.",
+        "Reason with ratios and proportions.",
+        "Calculate percentages of quantities.",
+        "Convert common units and solve measurement problems."
+      ],
+      "lesson_sequence": [
+        "Fraction-decimal-percent equivalence",
+        "Ratios and proportions",
+        "Percent of a quantity, percentage change, and practical problems",
+        "Units of measure and conversions"
+      ],
+      "existing_files": [
+        "my-book/src/abacus-ii/lesson-3-percents-and-units-of-measure.md"
+      ],
+      "new_files": [
+        "my-book/src/abacus-ii/lesson-8-ratios-and-proportions.md"
+      ],
+      "assessment_id": "ratios-percentages-measurement"
+    },
+    {
+      "number": 8,
+      "title": "Powers and Roots",
+      "objectives": [
+        "Recognize powers and square numbers.",
+        "Identify perfect squares.",
+        "Estimate square roots.",
+        "Extract and verify square roots using the taught abacus method."
+      ],
+      "lesson_sequence": [
+        "Powers, squares, and perfect-square patterns",
+        "Estimating square roots",
+        "Extracting square roots",
+        "Checking roots and approximating non-perfect squares"
+      ],
+      "existing_files": [
+        "my-book/src/abacus-ii/lesson-4-extracting-square-roots.md"
+      ],
+      "new_files": [
+        "my-book/src/abacus-ii/lesson-9-powers-squares-and-perfect-squares.md",
+        "my-book/src/abacus-ii/lesson-10-estimating-and-checking-square-roots.md"
+      ],
+      "assessment_id": "powers-and-roots"
+    },
+    {
+      "number": 9,
+      "title": "Signed Numbers and Advanced Subtraction",
+      "objectives": [
+        "Interpret positive and negative values.",
+        "Represent signed quantities on a number line.",
+        "Subtract a larger number from a smaller number.",
+        "Apply signed-number reasoning to practical contexts."
+      ],
+      "lesson_sequence": [
+        "Positive and negative numbers and number-line direction",
+        "Subtracting a larger number from a smaller number on the abacus",
+        "Signed-number applications and mixed-operation review"
+      ],
+      "existing_files": [
+        "my-book/src/abacus-ii/lesson-5-subtracting-larger-from-smaller.md"
+      ],
+      "new_files": [
+        "my-book/src/abacus-ii/lesson-11-positive-and-negative-numbers.md",
+        "my-book/src/abacus-ii/lesson-12-signed-number-applications.md"
+      ],
+      "assessment_id": "signed-numbers"
+    }
+  ],
+  "cross_unit_lesson_conventions": [
+    "Learning objectives use observable verbs and measurable outcomes.",
+    "State prerequisites and vocabulary.",
+    "Explain mathematical meaning before the bead procedure.",
+    "Provide tactile and verbal step-by-step abacus instructions.",
+    "Include worked examples from simple to complex.",
+    "Identify common errors and corrective strategies.",
+    "Include guided practice and independent practice.",
+    "Provide answer keys and worked reasoning for selected items.",
+    "Require estimation and inverse-operation or other verification.",
+    "Provide accessible nonvisual descriptions and avoid reliance on color-only distinctions."
+  ],
+  "assessment_plan": {
+    "within_each_unit": [
+      "Unit introduction and objectives",
+      "Pre-test before instruction",
+      "Lessons in prerequisite order",
+      "Guided practice",
+      "Independent practice",
+      "Unit test after instruction",
+      "Remediation and enrichment guidance"
+    ],
+    "cumulative_checkpoints": [
+      {
+        "after_unit": 2,
+        "title": "Whole-Number Addition and Subtraction Mastery"
+      },
+      {
+        "after_unit": 4,
+        "title": "Four Whole-Number Operations Mastery"
+      },
+      {
+        "after_unit": 5,
+        "title": "Decimal Arithmetic Mastery"
+      },
+      {
+        "after_unit": 7,
+        "title": "Fractions, Ratios, and Percentages Mastery"
+      },
+      {
+        "after_unit": 9,
+        "title": "Comprehensive Abacus Proficiency"
+      }
+    ],
+    "legacy_assessment_mapping": {
+      "unit-1-pre-test.md": "Replace/revise as foundations pre-test or whole-number addition/subtraction pre-test after a content audit.",
+      "unit-1-test.md": "Revise for whole-number addition and subtraction.",
+      "unit-2-pre-test.md": "Revise for whole-number multiplication.",
+      "unit-2-test.md": "Revise for whole-number multiplication.",
+      "unit-3-pre-test.md": "Revise for whole-number division or retain as a diagnostic after checking its questions.",
+      "unit-3-test.md": "Revise for whole-number division.",
+      "unit-4-pre-test.md": "Repurpose for decimal arithmetic after checking content.",
+      "unit-4-test.md": "Repurpose for decimal arithmetic after checking content."
+    },
+    "new_assessment_files": [
+      "my-book/src/assessments/unit-5-pre-test.md",
+      "my-book/src/assessments/unit-5-test.md",
+      "my-book/src/assessments/unit-6-pre-test.md",
+      "my-book/src/assessments/unit-6-test.md",
+      "my-book/src/assessments/unit-7-pre-test.md",
+      "my-book/src/assessments/unit-7-test.md",
+      "my-book/src/assessments/unit-8-pre-test.md",
+      "my-book/src/assessments/unit-8-test.md",
+      "my-book/src/assessments/unit-9-pre-test.md",
+      "my-book/src/assessments/unit-9-test.md"
+    ]
+  },
+  "original_file_inventory": [
+    "my-book/src/SUMMARY.md",
+    "my-book/src/pre-unit-1/counting-method.md",
+    "my-book/src/lessons/lesson-01-setting-reading-adding-numbers.md",
+    "my-book/src/lessons/lesson-02-indirect-addition.md",
+    "my-book/src/lessons/lesson-03-adding-multi-digit-numbers.md",
+    "my-book/src/lessons/lesson-04-adding-decimals.md",
+    "my-book/src/lessons/lesson-05-multiplying-whole-numbers.md",
+    "my-book/src/lessons/lesson-06-multi-digit-multipliers.md",
+    "my-book/src/lessons/lesson-07-multiplying-any-number-of-digits.md",
+    "my-book/src/lessons/lesson-08-multiplying-decimals-and-series.md",
+    "my-book/src/lessons/lesson-09-subtracting-whole-numbers.md",
+    "my-book/src/lessons/lesson-10-subtracting-decimals.md",
+    "my-book/src/lessons/lesson-11-short-division-and-remainders.md",
+    "my-book/src/lessons/lesson-12-long-division.md",
+    "my-book/src/lessons/lesson-13-trial-divisor-and-upward-correction.md",
+    "my-book/src/lessons/lesson-14-downward-correction-and-zeros.md",
+    "my-book/src/lessons/lesson-15-dividing-decimals-and-series.md",
+    "my-book/src/abacus-ii/overview.md",
+    "my-book/src/abacus-ii/lesson-1-adding-and-subtracting-fractions.md",
+    "my-book/src/abacus-ii/lesson-2-multiplying-and-dividing-fractions.md",
+    "my-book/src/abacus-ii/lesson-3-percents-and-units-of-measure.md",
+    "my-book/src/abacus-ii/lesson-4-extracting-square-roots.md",
+    "my-book/src/abacus-ii/lesson-5-subtracting-larger-from-smaller.md",
+    "my-book/src/assessments/assessment-guidance.md",
+    "my-book/src/assessments/cumulative-exit-assessment.md",
+    "my-book/src/assessments/unit-1-pre-test.md",
+    "my-book/src/assessments/unit-1-test.md",
+    "my-book/src/assessments/unit-2-pre-test.md",
+    "my-book/src/assessments/unit-2-test.md",
+    "my-book/src/assessments/unit-3-pre-test.md",
+    "my-book/src/assessments/unit-3-test.md",
+    "my-book/src/assessments/unit-4-pre-test.md",
+    "my-book/src/assessments/unit-4-test.md",
+    "my-book/src/practice/setting-and-reading.md",
+    "my-book/src/practice/addition.md",
+    "my-book/src/practice/subtraction.md",
+    "my-book/src/practice/multiplication.md",
+    "my-book/src/practice/division.md",
+    "my-book/src/practice/fractions-and-advanced-operations.md",
+    "my-book/src/practice/mixed-review.md",
+    "my-book/src/practice/everyday-applications.md",
+    "my-book/src/practice/independent-mastery-check.md"
+  ],
+  "implementation_notes": [
+    "The manifest is a design and reconstruction record; it is not a byte-for-byte backup of the original Markdown source files.",
+    "Prefer preserving original lesson paths and content where practical; use SUMMARY.md ordering to establish the new sequence.",
+    "Where a legacy lesson mixes a whole-number operation with decimals or a second topic, create clearly scoped bridge pages or split the source lesson only after auditing its headings and internal links.",
+    "Do not invent or silently repair unclear mathematical procedures; flag them for author review.",
+    "Audit the legacy Lesson 14 file because the repository tree reports a one-byte file, which may indicate that the expected lesson body is missing.",
+    "Run mdbook build and inspect all internal links after editing; do not claim a successful build unless it is actually run."
+  ],
+  "status": "baseline_manifest_created_before_curriculum_edits"
+}
