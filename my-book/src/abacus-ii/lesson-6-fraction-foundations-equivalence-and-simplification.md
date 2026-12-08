@@ -12,7 +12,8 @@ Fractions can represent quantities smaller than one, quantities greater than one
 
 ## Equivalent fractions
 
-> **Warning:** To create an equivalent fraction, multiply or divide the numerator and denominator by the same nonzero number. Changing only one part changes the value.
+> [!WARNING]
+> To create an equivalent fraction, multiply or divide the numerator and denominator by the same nonzero number. Changing only one part changes the value.
 
 Multiplying or dividing the numerator and denominator by the same nonzero number produces an equivalent fraction:
 \[
