@@ -51,7 +51,8 @@ Compare your answers with those that follow:
 
 ## Subtracting a Larger Number from a Smaller One
 
-> **Warning:** The result is negative because the subtrahend is greater than the minuend. Determine the sign from that comparison before interpreting the bead pattern; the bead pattern alone should not be mistaken for a positive result.
+> [!WARNING]
+> The result is negative because the subtrahend is greater than the minuend. Determine the sign from that comparison before interpreting the bead pattern; the bead pattern alone should not be mistaken for a positive result.
 
 When you subtract a larger number from a smaller one, you will find a column where you cannot make a subtraction because not enough value is set on that column to subtract from. Borrow an imaginary \(1\) from the column immediately to the left. Then, continue subtracting using the methods of subtraction you already know. Finally, clear \(1\) on column \(1\) and read the inactive beads.
 
