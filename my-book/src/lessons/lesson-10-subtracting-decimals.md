@@ -13,7 +13,8 @@ After completing this lesson, you will be able to
 
 ## Determining the Decimal Point
 
-> **Warning:** Do not align decimal numbers by their rightmost written digit alone. Align decimal points so tenths subtract from tenths, hundredths from hundredths, and so on.
+> [!WARNING]
+> Do not align decimal numbers by their rightmost written digit alone. Align decimal points so tenths subtract from tenths, hundredths from hundredths, and so on.
 
 Except for setting up the problem, the process of subtracting decimals is the same as that for subtracting whole numbers. Just as when adding decimals, ensure that the decimal point of the number containing the most decimal places is set to coincide with the appropriate unit mark. As in addition, if the number with the most digits to the right of the decimal point has three or less decimal places, use the first unit mark from the right as the decimal point. If there are four, five, or six decimal places, use the second unit mark from the right as the decimal point. If there are seven, eight, or nine decimal places, use the third unit mark from the right as the decimal point, and so forth. The unit mark separates the whole-number digits from the decimal digits. The last whole-number digit of a number is found on the column immediately to the left of the appropriate unit mark.
 
