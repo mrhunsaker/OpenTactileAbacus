@@ -11,7 +11,8 @@ After completing this lesson, you will be able to
 
 ## Directly and Indirectly Adding Numbers With Two or More Digits
 
-> **Warning:** Enter each addend as a complete number from left to right. A zero still occupies a place; skipping it shifts every digit to its right and changes the value.
+> [!WARNING]
+> Enter each addend as a complete number from left to right. A zero still occupies a place; skipping it shifts every digit to its right and changes the value.
 
 Addition on the abacus is always performed in a left-to-right direction. When adding numbers that have two or more digits, you enter one entire number, setting it from left to right, before moving on to the next number. Adding numbers in a left-to-right direction eliminates the need for carrying numbers.
 
