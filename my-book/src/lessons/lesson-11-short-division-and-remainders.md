@@ -25,6 +25,8 @@ When setting up a division problem on the abacus, the divisor is set to the far 
 
 ## Quotient Figure Placement in Short-Division Problems
 
+> **Warning:** Decide whether the first quotient step uses one dividend digit or two before placing the quotient figure. The `SAME, SKIP` rule depends on that digit-count comparison; skipping (or not skipping) in the wrong case shifts the entire quotient.
+
 To work a short-division problem, divide the first digit of the dividend by the one-digit divisor. If the first digit of the dividend is smaller than the divisor, however, divide the first two digits of the dividend by the one-digit divisor. This results in a quotient figure that is either set on the column immediately left of the dividend or on the second column left of the dividend. This separates it from the first digit of the dividend by one unused column.
 
 The rule for determining where to place the quotient figure is as follows: If you divide the first digit of the dividend only by the first digit of the divisor, you are dividing a one-digit number by a one-digit number. Refer to this as SAME. Why? Both the number of digits being divided and the number of digits doing the dividing have the same number of digits. In other words, the first digit of the dividend and the first digit of the divisor (and in some cases, the only digit of the divisor) have the same number of digits.
