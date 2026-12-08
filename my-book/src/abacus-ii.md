@@ -966,20 +966,20 @@ Compare your answers with those that follow:
 - \(914\)
 - \(8,328\)
 - \(45,910\)
-- \(\\)0.22$
-- \(\\)45.92$
+- \\$0.22
+- \\$45.92
 
 ## Subtracting a Larger Number from a Smaller One
 
 When you subtract a larger number from a smaller one, you will find a column where you cannot make a subtraction because not enough value is set on that column to subtract from. Borrow an imaginary \(1\) from the column immediately to the left. Then, continue subtracting using the methods of subtraction you already know. Finally, clear \(1\) on column \(1\) and read the inactive beads.
 
-You have used \(10\), \(100\), \(1\),000, or another base \(10\) number as the larger number. What happens when you subtract \(2,000\) from \(634\)? Set \(634\) on columns \(3\), \(2\), and \(1\). From this number, subtract \(2\),000. The \(2\) of \(2\),000 must be subtracted in the thousands column (column 4). This column contains no value. To subtract \(2\) from \(0\), clear \(1\) left and set \(8\). You cannot actually clear \(1\) on column \(5\) because it contains no value. Just pretend it is there and clear it. Then set \(8\) on column \(4\). Clear \(1\) from column \(1\), then read the inactive beads to find that \(634-2000=-1,366\). In the same way, if you had \(\\)6.34\( in your checkbook and you wrote a check for \)\\(20\), you would subtract \(\\)20\( from \)\\(6.34\). You are \(\\)13.66~ overdrawn\(, that is, your balance is \)-13~ dollars~ and ~66~ cents$.
+You have used \\(10\\), \\(100\\), \\(1,000\\), or another base-ten number as the larger number. What happens when you subtract \\(2,000\\) from \\(634\\)? Set \\(634\\) on columns \\(3\\), \\(2\\), and \\(1\\). From this number, subtract \\(2,000\\). The \\(2\\) of \\(2,000\\) must be subtracted in the thousands column (column 4). This column contains no value. To subtract \\(2\\) from \\(0\\), clear \\(1\\) left and set \\(8\\). You cannot actually clear \\(1\\) on column \\(5\\) because it contains no value. Just pretend it is there and clear it. Then set \\(8\\) on column \\(4\\). Clear \\(1\\) from column \\(1\\), then read the inactive beads to find that \\(634-2,000=-1,366\\). In the same way, if you had \\$6.34 in your checkbook and wrote a check for \\$20.00, you would subtract \\$20.00 from \\$6.34. You are \\$13.66 overdrawn; that is, your balance is negative \\$13.66.
 
-Now, instead of subtracting \(\\)20\( from \)\\(6.34\), subtract \(\\)50\( from \)\\(6.34\). Apply the indirect method for subtracting \(5\) by clearing an imaginary \(1\) from column \(5\) and setting \(5\) on column \(4\). Clear \(1\) in column \(1\). Then, read the inactive beads to find that \(\\)6.34-\\(50.00=-\\)43 ~and ~66 ~cents$.
+Now, instead of subtracting \\$20.00 from \\$6.34, subtract \\$50.00 from \\$6.34. Apply the indirect method for subtracting \\(5\\) by clearing an imaginary \\(1\\) from column \\(5\\) and setting \\(5\\) on column \\(4\\). Clear \\(1\\) in column \\(1\\). Then read the inactive beads to find that \\$6.34 - \\$50.00 = -\\$43.66.
 
 Similarly, subtract \(8,000\) from \(634\). Clear an imaginary \(1\) from column \(5\) and set \(2\) on column \(4\). Clear \(1\) from column \(1\). Read the inactive beads to find \(-7,366\).
 
-For another example, imagine your bank balance shows \(\\)422\( and you write checks for \)\\(600\). To find out how much you are overdrawn, set \(422\) on columns \(3\), \(2\), and \(1\) and subtract \(600\). To subtract the \(6\) of \(600\) from the \(4\) of \(422\), clear an imaginary \(1\) from column \(4\). Then set \(5\) and clear \(1\) on column \(3\). Clear \(1\) from column \(1\). Now read the inactive beads. You are overdrawn by \$178.
+For another example, imagine your bank balance shows \\$422.00 and you write checks for \\$600.00. To find out how much you are overdrawn, set \\(422\\) on columns \\(3\\), \\(2\\), and \\(1\\) and subtract \\(600\\). To subtract the \\(6\\) of \\(600\\) from the \\(4\\) of \\(422\\), clear an imaginary \\(1\\) from column \\(4\\). Then set \\(5\\) and clear \\(1\\) on column \\(3\\). Clear \\(1\\) from column \\(1\\). Now read the inactive beads. You are overdrawn by \\$178.00.
 
 So far, you have subtracted larger numbers like \(600\), \(1\),000, \(2\),000, \(5\),000, and \(8\),000 from smaller numbers. This method also works when the larger number does not end in zeros. For example, subtract \(39\) from \(15\). Set \(15\) on columns \(2\) and \(1\). To subtract the \(3\) of \(39\) from the \(1\) of \(15\), borrow \(100\) and clear an imaginary \(1\) from column \(3\). Then, set \(7\) on column \(2\). To subtract \(9\) from \(5\) on column \(1\), clear \(1\) left from column \(2\) and set \(1\) on column \(1\). Now clear \(1\) on column \(1\). Read the inactive beads. Your answer is \(-24\).
 
@@ -1072,7 +1072,7 @@ Compare your answers with those that follow:
 Complete the following questions with all the correct answers. Don't assume that only one answer is correct. Sometimes two or three are needed to answer the question correctly. Questions 1\-18 are worth \(5\) points each. Question \(19\) is worth \(10\) points.
 
 - You purchase an item that costs \(\\)7.82\( and pay with a \)\\(10\) bill. The quickest way to determine how much change the salesclerk owes you is to set
-  - \(1,000 on your abacus and subtract \)782$.
+  - Set \\(1,000\\) on your abacus and subtract \\(782\\).
   - \(782\) on your abacus, clear \(1\) from column \(1\) in the active beads, and read the inactive beads.
   - \(782\) on your abacus and read its complement.
     Questions \(2\) and \(3\) refer to the problem \(27-400\).
@@ -1151,14 +1151,14 @@ Questions \(16\) through \(18\) refer to the problem \(59-77+2,613\).
 - To work this problem you must borrow
   
   - \(100\).
-  - $1,000.
-  - $10,000.
+  - \\(1,000\\).
+  - \\(10,000\\).
 
 - When working the problem, \(59-77+2,613\), your final step is to
   
   - subtract the borrowed \(100\).
   - clear \(1\) on column \(1\) and read the inactive beads.
-  - subtract the borrowed $10,000.
+  - subtract the borrowed \\(10,000\\).
 
 - Find \(59-77+2,613\).
   
