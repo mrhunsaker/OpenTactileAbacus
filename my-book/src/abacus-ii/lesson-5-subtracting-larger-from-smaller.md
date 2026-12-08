@@ -1,6 +1,6 @@
 # Lesson 5: Subtracting the Larger Number from a Smaller Number
 
-Lesson \(1\) explained how to add and subtract fractions, while Lesson \(2\) demonstrated how to multiply and divide them. Lesson \(3\) described how to find percents and work with units of measure. Lesson \(4\) explained how to extract square roots. This lesson, which concludes "Abacus II," demonstrates how to subtract a larger number from a smaller one and how to subtract a series of numbers.
+Earlier advanced lessons introduced fraction operations, percentages, measurement, and square roots. This lesson develops signed subtraction: using the Cranmer abacus to subtract a larger number from a smaller one and to work with a series of signed changes.
 
 You might think it is difficult to subtract a larger number from a smaller one (e.g., \(39\) from \(15\)). Using the steps in this lesson, however, you will find it is simple, fast, and accurate. Subtracting larger numbers from smaller numbers is used when banking, balancing checkbooks, accounting, and shopping. Learning to subtract a larger number from a smaller one will help you achieve your goal of performing advanced calculations the abacus way.
 

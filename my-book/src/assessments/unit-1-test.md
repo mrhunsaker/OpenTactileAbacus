@@ -1,25 +1,23 @@
-# Unit test: Unit 1 — Addition
+# Unit test: Unit 1 — Abacus Foundations and Number Sense
 
-Use the abacus. Show or describe the bead movements and identify when you use a complement.
+Use the Cranmer abacus where indicated. Explain the place value and bead pattern for at least two items.
 
-1. \(7 + 5\)
-2. \(8 + 6\)
-3. \(24 + 13\)
-4. \(38 + 27\)
-5. \(146 + 278\)
-6. \(509 + 386\)
-7. \(2.7 + 1.8\)
-8. Explain when indirect addition is useful and describe the complement used in one problem above.
+1. Set and read 7,042.
+2. Write 50,306 in expanded form.
+3. Explain why 4,080 and 4,800 are different.
+4. State the five-complement of 3.
+5. State the ten-complement of 8.
+6. Rewrite \(6+8\) using a ten-complement.
+7. Rewrite \(14-6\) using a ten-complement.
+8. Estimate 2,487 + 3,612 and explain how you chose the estimate.
 
-## Unit 1 answer key
+## Answer key
 
-1. 12
-2. 14
-3. 37
-4. 65
-5. 424
-6. 895
-7. 4.5
-8. The learner should explain that an indirect/complement procedure is used when a direct bead change is inconvenient, and correctly identify an equivalent five- or ten-complement operation.
-
----
+1. 7,042
+2. 50,000 + 300 + 6
+3. The 8 occupies different place-value columns.
+4. 2
+5. 2
+6. 6 + 10 - 2 = 14
+7. 14 - 10 + 4 = 8
+8. Approximately 6,100; accept a reasonable estimate and explanation.

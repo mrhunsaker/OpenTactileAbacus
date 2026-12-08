@@ -1,19 +1,21 @@
-# Pre-test: Unit 1 — Addition
+# Pre-test: Unit 1 — Abacus Foundations and Number Sense
 
-Complete before studying Unit 1. Do not use an abacus.
+Complete before Unit 1. Do not use the abacus unless the instructor is assessing tactile familiarity.
 
-1. Solve \(6 + 3\).
-2. Solve \(8 + 7\).
-3. Solve \(24 + 5\).
-4. Solve \(36 + 20\).
-5. In \(47 + 8\), which place-value column contains the 7?
-6. Explain one way to check an addition answer.
+1. Write 4,205 in expanded form.
+2. What is the value of the 6 in 3,604?
+3. Explain the role of zero in 5,018.
+4. What number completes \(2+\square=5\)?
+5. What number completes \(7+\square=10\)?
+6. Estimate 398 + 205 to the nearest hundred.
+7. Explain one way to check an arithmetic answer.
 
-## Pre-test answer key
+## Answer key
 
-1. 9
-2. 15
-3. 29
-4. 56
-5. Ones column
-6. Accept a relevant method, such as adding in a different order, estimating, or checking with subtraction.
+1. 4,000 + 200 + 0 + 5
+2. 600
+3. It is a placeholder preserving the tens position.
+4. 3
+5. 3
+6. About 600
+7. Accept a valid estimate or inverse-operation check.

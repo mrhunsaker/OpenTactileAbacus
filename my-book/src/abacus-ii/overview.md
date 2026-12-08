@@ -1,21 +1,17 @@
-# ABACUS II
+# Abacus II: Advanced Arithmetic
 
-# Overview
+## Overview
 
-"Abacus I" introduced the basic operations of arithmetic. Now that you've successfully mastered adding, subtracting, multiplying, and dividing the abacus way, "Abacus II" explains how these four operations enable you to perform more advanced calculations.
+Abacus II extends the whole-number and decimal skills developed in the earlier units. It organizes advanced arithmetic by prerequisite concepts rather than treating each inherited chapter as an unrelated topic.
 
-The goal of "Abacus II" is to teach you how to solve more complex mathematical problems. You can even apply your skills to everyday problems like adding and subtracting quantities and making money transactions.
+The advanced sequence covers:
 
-After completing this course, you will be able to use a Cranmer abacus to
+- fraction meaning, equivalence, simplification, and comparison;
+- addition, subtraction, multiplication, and division of fractions;
+- ratios, proportions, percentages, and measurement;
+- powers, squares, perfect squares, and square-root estimation and extraction;
+- positive and negative values, including subtraction when the subtrahend is larger than the minuend.
 
-- add and subtract fractions;
+The Cranmer abacus is a place-value tool for representing nonnegative digit magnitudes. Signed-number work therefore requires an explicit sign convention in addition to the bead representation. Learners should never infer a negative sign merely from an empty or cleared abacus.
 
-- multiply and divide fractions;
-
-- find percents and work with units of measures;
-
-- extract square roots; and 
-
-- subtract a larger number from a smaller one.
-
-To achieve these objectives, the course is composed of five lessons. Lesson \(1\) explains how to reduce fractions, as well as how to add and subtract them. Lesson \(2\) explains how to multiply and divide fractions. Lesson \(3\) explains how to use percents and units of measures. Lesson \(4\) explains how to extract square roots. The last lesson, Lesson \(5\), explains how to subtract a larger number from a smaller one.
+Each advanced unit begins with a diagnostic pre-test and ends with a unit test. Learners should explain the mathematical reason for each procedure, estimate before calculating, and verify results whenever an inverse operation or comparison is available.
