@@ -16,7 +16,8 @@ Now you are ready to set a problem with a two-digit multiplier and a one-digit m
 
 ## The Rules of Positioning
 
-> **Tip:** Treat every partial product as a two-digit quantity, writing a leading zero mentally when the product has one digit. This keeps each partial product aligned with its intended place value.
+> [!TIP]
+> Treat every partial product as a two-digit quantity, writing a leading zero mentally when the product has one digit. This keeps each partial product aligned with its intended place value.
 
 Whenever the multiplier has two or more digits, apply them in their natural order of occurrence—that is, from left to right. In the problem 28 times 6 equals 168, first multiply the 2 of 28 times 6, then the 8 of 28 times 6. Multiply the first digit of the multiplier (i.e., the 2 of 28) times 6. The product 12 is set on the first two columns immediately to the right of 6. This is called the first position. After entering 12, do not move your right hand. Rather, let it remain resting on the 2 of 12. Now multiply the second digit of the multiplier (i.e., the 8 of 28) times 6, which produces 48. Set 48 in the second position—that is, the second and third columns to the right of 6. The 4 of 48 is set on the same column containing the 2 of 1 2, where your right hand is now resting. Set the 4 of 48 indirectly by setting 5 and clearing 1. Then move to the third column to the right of 6 (i.e., column 1) and set the 8 of 48 directly. Finally, clear the multiplicand 6. The answer is 168.
 

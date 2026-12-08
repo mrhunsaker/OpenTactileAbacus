@@ -98,7 +98,8 @@ Compare your answers with those that follow:
 
 ## Dividing Fractions
 
-> **Warning:** For division, multiply by the reciprocal of the second fraction—not the first. Keep the dividend unchanged and invert only the divisor.
+> [!WARNING]
+> For division, multiply by the reciprocal of the second fraction—not the first. Keep the dividend unchanged and invert only the divisor.
 
 Division is the inverse operation of multiplication. The steps for dividing fractions are almost the same as for multiplying them. First, set the first fraction. Then, invert the divisor. Finally, multiply numerator by numerator, and denominator by denominator. The inverted divisor is called the reciprocal of the divisor. Thus, when dividing fractions, you are actually multiplying the dividend by the reciprocal of the divisor. To divide \(\frac{2}{3}\) by \(\frac{3}{4}\) you invert the divisor \(\frac{3}{4}\), by changing it to \(\frac{4}{3}\). Then you multiply \(\frac{2}{3}\) by \(\frac{4}{3}\). The quotient is \(\frac{8}{9}\).
 

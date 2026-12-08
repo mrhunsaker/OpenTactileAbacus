@@ -12,7 +12,8 @@ After completing this lesson, you will be able to
 
 ## Accurately Placing the Decimal Point When Multiplying Decimals
 
-> **Important:** Multiply as whole numbers first, then place the decimal point using the total number of decimal places in both factors. Check the result against an estimate; a misplaced point commonly changes the answer by a factor of 10, 100, or more.
+> [!IMPORTANT]
+> Multiply as whole numbers first, then place the decimal point using the total number of decimal places in both factors. Check the result against an estimate; a misplaced point commonly changes the answer by a factor of 10, 100, or more.
 
 The procedure for multiplying decimals is exactly the same as that for multiplying whole numbers. Ignore the decimal point when setting up the problem and when doing the actual multiplication. After completing the multiplication, point off as many decimal places in the product, from right to left, as there are decimal places in the multiplier and the multiplicand combined. The terms to count off and to point off mean the same thing. However, to count off refers to whole numbers; to point off pertains to decimals.
 

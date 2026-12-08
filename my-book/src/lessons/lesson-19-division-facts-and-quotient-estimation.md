@@ -10,7 +10,8 @@ Division can mean sharing a quantity into equal groups or determining how many g
 
 ## Multiplication and division are inverse operations
 
-> **Tip:** Use the related multiplication fact to check a quotient: divisor × quotient should equal the dividend when there is no remainder. With a remainder, add the remainder to that product.
+> [!TIP]
+> Use the related multiplication fact to check a quotient: divisor × quotient should equal the dividend when there is no remainder. With a remainder, add the remainder to that product.
 
 If (8\times7=56), then (56\div8=7) and (56\div7=8). Recall multiplication facts before attempting long division. This gives a way to estimate quotient digits and check the final quotient.
 

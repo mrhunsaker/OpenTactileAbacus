@@ -58,7 +58,8 @@ Compare your answers with those that follow:
 
 ## Adding Fractions
 
-> **Warning:** Add or subtract numerators only after the fractions have the same denominator. The denominator names the size of each part; adding denominators does not preserve that unit.
+> [!WARNING]
+> Add or subtract numerators only after the fractions have the same denominator. The denominator names the size of each part; adding denominators does not preserve that unit.
 
 When adding two or more fractions, begin by reducing each fraction to its simplest form. Then, find the least common denominator, and express each fraction using the common denominator. Add any whole numbers. Then add the numerators.
 

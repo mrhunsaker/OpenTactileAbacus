@@ -17,7 +17,8 @@ The zero in the hundredths place is a placeholder. It must be retained when sett
 
 ## Align decimal quantities
 
-> **Warning:** Align decimal points, not the last digits. A zero may be appended to the right of a decimal without changing its value (for example, 2.5 = 2.50), but moving a digit to another place changes the quantity.
+> [!WARNING]
+> Align decimal points, not the last digits. A zero may be appended to the right of a decimal without changing its value (for example, 2.5 = 2.50), but moving a digit to another place changes the quantity.
 
 Before adding or subtracting decimals:
 1. Identify the number with the greatest number of decimal places.

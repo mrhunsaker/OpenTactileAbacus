@@ -16,7 +16,8 @@ A pre-test is diagnostic, not a grade. Use it to identify skills that need revie
 
 ## Accessible administration
 
-> **Important:** Assess mathematical understanding, not speed or a single response mode. A learner may explain a method orally, use tactile materials, or demonstrate bead movements when the objective is conceptual accuracy; record the evidence consistently.
+> [!IMPORTANT]
+> Assess mathematical understanding, not speed or a single response mode. A learner may explain a method orally, use tactile materials, or demonstrate bead movements when the objective is conceptual accuracy; record the evidence consistently.
 
 - Provide a Cranmer abacus for tasks assessing abacus technique.
 - Present questions in the learner's preferred accessible format, including braille, large print, or verbal presentation.

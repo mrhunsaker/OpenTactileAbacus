@@ -12,7 +12,8 @@ The bead pattern represents one digit from 0 through 9 in each column. The value
 
 ## Compose and decompose numbers
 
-> **Warning:** Never remove an internal zero when setting a number. Zero may contribute no units in its own column, but it preserves the place value of the digits on either side.
+> [!WARNING]
+> Never remove an internal zero when setting a number. Zero may contribute no units in its own column, but it preserves the place value of the digits on either side.
 
 Expanded notation makes place value explicit:
 

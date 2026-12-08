@@ -10,7 +10,8 @@ When denominators are equal, compare numerators. When numerators are equal and d
 
 ## Common denominators
 
-> **Important:** A common denominator does not mean adding the denominators. Rewrite each fraction as an equivalent fraction with the shared denominator, then compare or operate on the numerators.
+> [!IMPORTANT]
+> A common denominator does not mean adding the denominators. Rewrite each fraction as an equivalent fraction with the shared denominator, then compare or operate on the numerators.
 
 Fractions with different denominators describe parts of different sizes. Before adding or subtracting them, express them in equivalent forms with a shared denominator.
 

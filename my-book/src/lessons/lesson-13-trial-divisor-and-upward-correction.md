@@ -13,7 +13,8 @@ After completing this lesson, you will be able to
 
 ## Determining the Trial Divisor
 
-> **Warning:** A trial divisor is an estimate, not the final quotient digit. After multiplying it by the divisor, compare the trial product with the current dividend portion and correct it before continuing.
+> [!WARNING]
+> A trial divisor is an estimate, not the final quotient digit. After multiplying it by the divisor, compare the trial product with the current dividend portion and correct it before continuing.
 
 Recall that in long division, the divisor can have more than one digit. Sometimes when dividing a wholenumber long-division problem, a quotient figure that is too high can result. To prevent this, you often use a trial divisor to estimate the quotient figure. As you know, you divide the first one or two digits of the dividend by the first digit of the divisor. For example, when dividing with a divisor such as 20, 61, or 529, you divide the first one or two digits of the dividend by the first digit of the divisor. If the second digit of the divisor is 3 or more, however, you can round off the first digit to the next number. Then use the first digit of the rounded-off number as the trial divisor.
 

@@ -6,7 +6,8 @@ You will divide a quantity successively by two or more divisors and determine th
 
 ## Procedure
 
-> **Warning:** Division is not commutative. Preserve the order of the dividend and divisor exactly as written; reversing them generally produces a different result.
+> [!WARNING]
+> Division is not commutative. Preserve the order of the dividend and divisor exactly as written; reversing them generally produces a different result.
 
 For a sequence such as \(N\div a\div b\), divide the original dividend by the first divisor. The first quotient becomes the dividend for the next division. Continue in the stated order.
 

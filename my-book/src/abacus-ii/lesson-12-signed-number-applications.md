@@ -15,7 +15,8 @@ Examples:
 
 ## Add and subtract signed quantities
 
-> **Tip:** Translate the context into a signed number before calculating. Keep the reference direction consistent—for example, gains and losses must use opposite signs—and check that the sign of the answer makes sense in the original situation.
+> [!TIP]
+> Translate the context into a signed number before calculating. Keep the reference direction consistent—for example, gains and losses must use opposite signs—and check that the sign of the answer makes sense in the original situation.
 
 Adding a positive amount moves in the positive direction. Adding a negative amount moves in the negative direction. Subtracting a positive amount reverses the positive direction; subtracting a negative amount reverses the negative direction.
 

@@ -10,7 +10,8 @@ After completing this lesson, you will be able to
 
 ## Placing the Decimal Point
 
-> **Warning:** When making the divisor a whole number, shift the decimal point in both the divisor and dividend the same number of places. Shifting only one number changes the value of the quotient.
+> [!WARNING]
+> When making the divisor a whole number, shift the decimal point in both the divisor and dividend the same number of places. Shifting only one number changes the value of the quotient.
 
 Problems involving the division of decimals are basically worked in the same way as those involving whole numbers. When dividing decimals, ignore the decimal point when setting up and working the problem. Set up and work the problem as you would a whole-number division problem. After completing the division, count off as many columns at the right end of the abacus as there are digits in the divisor, plus one more for the process of division. This brings you to the zero point. Only then do you account for the decimal points.
 

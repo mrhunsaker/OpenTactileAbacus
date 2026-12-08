@@ -14,7 +14,8 @@ Use rounding or compatible numbers to predict the approximate result. For exampl
 
 ## Check decimal operations
 
-> **Tip:** Use a whole-number estimate with the same scale as the original quantities. If the exact result is far outside the estimated range, check decimal placement and the number of places shifted.
+> [!TIP]
+> Use a whole-number estimate with the same scale as the original quantities. If the exact result is far outside the estimated range, check decimal placement and the number of places shifted.
 
 Use inverse operations:
 - Check a decimal sum by subtracting one addend.
