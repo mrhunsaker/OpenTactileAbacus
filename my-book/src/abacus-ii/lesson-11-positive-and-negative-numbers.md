@@ -1,40 +1,54 @@
-# Positive and Negative Numbers
+# Positive and Negative Numbers on the Cranmer Abacus
 
 ## Learning objectives
 
-You will interpret positive and negative values, locate signed numbers on a number line, and explain why subtracting a larger number from a smaller number can produce a negative result.
+You will explain positive and negative values, read active and inactive beads, and describe how the Cranmer abacus can represent the magnitude of a negative result.
 
-## Number-line meaning
+## Positive and negative values
 
-Positive numbers are greater than zero; negative numbers are less than zero. Zero is neither positive nor negative. Values increase as you move right on a conventional number line and decrease as you move left.
+Positive numbers are greater than zero; negative numbers are less than zero. Zero is neither positive nor negative. On a number line, positive values lie to the right of zero and negative values lie to the left.
 
 For example:
 \[
 5-8=-3
 \]
-Starting at 5 and moving eight units left ends at negative 3.
+Starting at 5 and moving eight units left ends at -3.
 
-## Subtraction as directed change
+## Active beads and inactive beads
 
-Subtraction can be interpreted as a change in value. If the amount removed is greater than the starting amount, the result passes through zero and becomes negative.
+The advanced subtraction method uses both sides of the Cranmer abacus:
 
-Practical contexts include:
-- A bank balance after spending more than the available balance.
-- A temperature falling below zero.
-- An elevation below a chosen reference level.
+- Beads moved toward the separation bar are **active** and represent the displayed positive digit.
+- Beads moved away from the separation bar toward the frame are **inactive** and represent the complementary digit.
+- On each column, the active digit and its inactive complement total 9.
 
-## Abacus representation
+For a number with two columns, the active number and its inactive complement total 99. For three columns, they total 999, and so on.
 
-The traditional Cranmer abacus represents nonnegative place-value quantities. A negative result therefore requires a convention that distinguishes sign from magnitude. Before using the advanced subtraction procedure, learn the sign convention specified for this curriculum and keep the sign separate from the magnitude during setup and reading.
+For example, if the active beads show 65 on two columns, the inactive beads show 34. Together, 65 and 34 make 99.
 
-Do not interpret a cleared abacus as automatically meaning a negative value. The sign must be explicitly recorded or represented according to the taught convention.
+## Representing a negative result
+
+The advanced subtraction procedure uses the inactive beads to read the magnitude of a negative result. After carrying out the borrowing and subtraction procedure taught in the following lesson, clear 1 from the units column as directed, then read the inactive beads. The inactive beads show the magnitude; the negative sign is supplied by the fact that the original subtrahend was larger than the minuend.
+
+Example:
+\[
+412-1,000=-588
+\]
+The active/inactive complement relationship allows the abacus to reveal 588 as the magnitude of the negative result after the prescribed final adjustment.
+
+Do not read the inactive beads as an ordinary positive answer during routine calculations. This is a special signed-subtraction procedure, and the sign depends on the comparison of the original quantities.
+
+## Number-line interpretation
+
+The complement procedure is a tactile representation of a negative difference, not a change to the definition of subtraction. For example, \(15-39=-24\) means the result is 24 units below zero.
 
 ## Practice
 
 - Locate -4, 0, and 3 on a number line.
-- Calculate (6-9), (12-17), and (4-4).
-- Explain the difference between the magnitude 3 and the signed value -3.
+- Calculate \(6-9\), \(12-17\), and \(4-4\).
+- Set 65 on two columns and read its inactive complement.
+- Explain why the active and inactive digits on two columns total 99.
 
 ## Mastery check
 
-Explain why (5-8) is negative and identify what additional sign information is needed when using an abacus designed to display nonnegative digits.
+Explain the difference between magnitude and sign. Demonstrate how active and inactive beads are related, and state when the inactive beads are used to read a negative result.
