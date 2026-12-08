@@ -12,6 +12,8 @@ After completing this lesson, you will be able to
 
 ## Setting Numbers
 
+> **Warning:** A bead has value only when moved toward the bar, and its value depends on its column. Do not confuse the physical bead count with the digit or place value represented.
+
 As with many other specialized tools, the abacus has a special language of its own. To enter a number on the abacus, you do not use the word write; instead you set a number. To erase or remove a number, use the word clear. For instance, to add 7 on a particular column, you'll be told, "Set 7." To subtract 7, you'll be told, "Clear 7." Adding is the mathematical process, whereas setting is the operation performed on each column of the abacus to accomplish the addition. For example, consider the addition of 5 plus 3, which equals 8. In order to add 3 to 5, you set three beads on the abacus. Adding refers to the mathematical process, whereas setting means moving the beads.
 
 Occasionally it will be necessary to add or to subtract the number 1 from the column immediately to the left of that upon which you are working. You will refer to this operation as "Set 1 left" or "Clear 1 left." "Set 1 left" simply means to add the digit 1 on the column immediately left of that upon which you are working. "Clear 1 left" simply means to subtract the digit 1 from the column immediately left of that upon which you are working. If you are told, "Clear 4 and set 1 left," remove 4 from the column upon which you are working, and set the digit 1 on the column immediately to the left. If you are asked, "Clear 1 left and set 6," remove 1 from the column immediately to the left of that upon which you are working, and enter 6 on the column upon which you are working.

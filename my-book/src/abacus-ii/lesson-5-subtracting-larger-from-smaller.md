@@ -51,6 +51,8 @@ Compare your answers with those that follow:
 
 ## Subtracting a Larger Number from a Smaller One
 
+> **Warning:** The result is negative because the subtrahend is greater than the minuend. Determine the sign from that comparison before interpreting the bead pattern; the bead pattern alone should not be mistaken for a positive result.
+
 When you subtract a larger number from a smaller one, you will find a column where you cannot make a subtraction because not enough value is set on that column to subtract from. Borrow an imaginary \(1\) from the column immediately to the left. Then, continue subtracting using the methods of subtraction you already know. Finally, clear \(1\) on column \(1\) and read the inactive beads.
 
 You have used \(10\), \(100\), \(1,000\), or another base-ten number as the larger number. What happens when you subtract \(2,000\) from \(634\)? Set \(634\) on columns \(3\), \(2\), and \(1\). From this number, subtract \(2,000\). The \(2\) of \(2,000\) must be subtracted in the thousands column (column 4). This column contains no value. To subtract \(2\) from \(0\), clear \(1\) left and set \(8\). You cannot actually clear \(1\) on column \(5\) because it contains no value. Just pretend it is there and clear it. Then set \(8\) on column \(4\). Clear \(1\) from column \(1\), then read the inactive beads to find that \(634-2,000=-1,366\). In the same way, if you had \$6.34 in your checkbook and wrote a check for \$20.00, you would subtract \$20.00 from \$6.34. You are \$13.66 overdrawn; that is, your balance is negative \$13.66.

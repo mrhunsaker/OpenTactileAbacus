@@ -16,6 +16,8 @@ For example, (29\div6=4) remainder (5), because (6\times4+5=29), and (5<6).
 
 ## Interpret the context
 
+> **Warning:** A remainder is not automatically an acceptable final answer. In a sharing problem it may remain as a remainder; in a grouping or measurement problem the context may require rounding up or converting the leftover amount.
+
 The same calculation can have different interpretations:
 - Four full vehicles can carry 29 people if each carries six, with five people left for another vehicle; a fifth vehicle is required.
 - If 29 objects are shared equally among six people, each receives four and five remain.

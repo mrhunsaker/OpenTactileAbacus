@@ -10,6 +10,8 @@ Addition combines quantities. Subtraction finds a difference or undoes an additi
 
 ## Work a series from left to right
 
+> **Warning:** Follow the order stated in the problem. For a sequence of additions and subtractions, update the running total one operation at a time; do not reorder terms unless you use a valid equivalent transformation.
+
 For a sequence of additions and subtractions without parentheses, process the operations in their written order. Keep a running total on the abacus. Set each new quantity in its correct place-value columns, then add or subtract it.
 
 Example:

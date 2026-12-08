@@ -38,6 +38,8 @@ Divide the 15 of 15,836 by the 4 of 428. This gives you a second quotient figure
 
 ## Treatment of Zeros
 
+> **Important:** A zero quotient digit is a placeholder with positional value. Do not omit it merely because the current partial dividend is smaller than the divisor; omitting it shifts the remaining quotient digits.
+
 It is important to note the treatment of zeros whenever they occur in the middle of the divisor. Each digit in the divisor, whether it is a zero or not, must be multiplied times any quotient figure, then subtracted from the correct corresponding position in the dividend.
 
 For example, divide 92,069 by 4,003. Set 4,003 on columns 13, 12, 11, and 10. Set 92,069 on columns 5, 4, 3, 2, and 1. Divide the 9 of 92,069 by the 4 of 4,003. This results in a first quotient figure of 2, which is set on the second column to the left of 9. Multiply the 4 of 4,003 times 2. Then subtract 08 from 09 in the first position. Multiply the first zero of 4,003 times 2. Then subtract 00 from 12 in the second position. Now multiply the second zero of 4,003 times 2. Then subtract 00 from 20 in the third position. Next multiply the 3 of 4,003 times the first quotient figure 2. Then subtract 06 from 06 in the fourth position. At this point, the dividend contains 12,009. Now divide the 12 of 12,009 by the 4 of 4,003. The second quotient figure is 3. Set this 3 immediately left of 12. Multiply 4,003 times 3. Then subtract 12 from 12 in the first position, 00 from 00 in the second position, 00 from 00 in the third position, and 09 from 09 in the fourth position. The dividend is now cleared. To read the answer, count off five columns at the right. That is, four columns for the four digits in 4,003, plus one more for the process of division. The answer is 23.

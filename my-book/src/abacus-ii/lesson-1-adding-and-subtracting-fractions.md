@@ -58,6 +58,8 @@ Compare your answers with those that follow:
 
 ## Adding Fractions
 
+> **Warning:** Add or subtract numerators only after the fractions have the same denominator. The denominator names the size of each part; adding denominators does not preserve that unit.
+
 When adding two or more fractions, begin by reducing each fraction to its simplest form. Then, find the least common denominator, and express each fraction using the common denominator. Add any whole numbers. Then add the numerators.
 
 When adding and subtracting fractions, the abacus is divided into three sections—whole numbers, numerators, and denominators. The first two unit marks at the right end of the abacus serve as section dividers. The left section is for whole numbers. It consists of the three columns to the left of the second unit mark, that is, columns \(9\), \(8\), and \(7\). The middle section is for numerators. It consists of the three columns to the left of the first unit mark, columns \(6\), \(5\), and \(4\). Finally, columns \(3\), \(2\), and \(1\) are for denominators. Since each section has three columns, take special care to place digits on the proper column in each section. The far right column within a section is for one-digit numbers. The two far right columns within a section are for two-digit numbers, and all three columns are used for three digit numbers. Because the unit marks separate the sections, you can easily distinguish whole numbers from numerators, and numerators from denominators. If a number has more than three digits, move a section to the left of the next unit mark so that numbers do not run into one another.

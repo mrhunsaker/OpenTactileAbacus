@@ -19,6 +19,8 @@ Each part of a multiplication problem has a name. Since this course will refer t
 
 ## Setting Up Whole-Number Multiplication Problems
 
+> **Warning:** Check the multiplicand position before multiplying. The number of unused columns to its right must be one more than the number of digits in the multiplier; a one-column shift changes the scale of the product. Zeros count as digits.
+
 To set up an entire multiplication problem on the abacus, set the multiplier to the extreme left. To determine where to set the multiplicand, go to the far right end of the abacus. Count to the left as many columns as there are digits in the multiplier and the multiplicand combined, plus one more column for the process of multiplication. Set the first digit of the multiplicand (i.e., the far left digit of the multiplicand) on the last column counted off. The remaining digits will follow sequentially to the right. After the entire multiplicand has been entered, there will be a number of unused columns to its right. If the multiplicand has been placed correctly, the number of unused columns will equal one more than the number of digits in the multiplier.
 
 When doing a multiplication problem on the abacus, multiply the multiplier times the multiplicand. Set the resulting subproduct to the right of the multiplicand, in a left-to-right direction. The final product will always appear at the extreme right end of the abacus with its final digit on column 1.

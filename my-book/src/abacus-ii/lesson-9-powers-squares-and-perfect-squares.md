@@ -6,6 +6,8 @@ You will interpret powers, calculate squares, recognize perfect squares, and use
 
 ## Powers
 
+> **Warning:** An exponent tells how many times the base is used as a factor. It does not mean multiply the base by the exponent: 3² = 3 × 3, not 3 × 2.
+
 A power represents repeated multiplication. For example, \(4^3=4\times4\times4=64\). The base is the number being multiplied; the exponent tells how many factors appear.
 
 A square is a number multiplied by itself:

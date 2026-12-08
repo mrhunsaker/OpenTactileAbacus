@@ -11,6 +11,8 @@ After completing this lesson, you will be able to
 
 ## Quotient Figure Placement in Long-Division Problems
 
+> **Tip:** Estimate the quotient's leading digit before setting it, then multiply it by the divisor and compare the product with the current dividend portion. The product must not exceed the portion being divided.
+
 Long division is the process by which a dividend containing any number of digits is divided by a divisor with two or more digits. Except for a few additional steps, long division is treated in the same way as short division: Divide the first one or two digits of the dividend by the first digit of the divisor only-regardless of the number of digits in the divisor. This results in a quotient figure that is set on the appropriate column to the left of the dividend, according to the rules of quotient figure placement. Multiply this quotient figure times each digit of the divisor. Subtract each resulting product from the appropriate columns in the dividend in keeping with the rules of positioning. After finishing one complete round of division, multiplication, and subtraction, repeat the process to develop the next quotient figure.
 
 ## Working Long-Division Problems

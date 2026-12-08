@@ -11,6 +11,8 @@ After completing this lesson, you will be able to
 
 ## Directly and Indirectly Adding Numbers With Two or More Digits
 
+> **Warning:** Enter each addend as a complete number from left to right. A zero still occupies a place; skipping it shifts every digit to its right and changes the value.
+
 Addition on the abacus is always performed in a left-to-right direction. When adding numbers that have two or more digits, you enter one entire number, setting it from left to right, before moving on to the next number. Adding numbers in a left-to-right direction eliminates the need for carrying numbers.
 
 For example, to add 18 plus 27 plus 36, begin by setting 18 on columns 2 and 1. Set 1 on column 2 with the right hand; then move one column to the right and enter 8 on column 1, again with the right hand. Next add 27 to 18, first by adding the 2 of 27 on column 2 directly to the 1 already on that column. Then add the 7 of 27 on column 1 to the 8 already on that column. It is impossible to add 7 directly to 8; so clear 3 from column 1 with the right hand, and set 1 left on column 2 with the left hand. The abacus now shows 45. To add 36, add 3 to the 4 on column 2 by setting 5 and clearing 2 with a continuous downward sweep of the right hand. Finally, add 6 indirectly to the 5 already on column 1. To do this, set 1 and clear 5 on column 1; then set 1 left directly on column 2. This gives a grand total of 81 on columns 2 and 1.

@@ -6,6 +6,8 @@ You will estimate the size of an answer before calculating, select a suitable ch
 
 ## Estimate before calculating
 
+> **Tip:** Record a quick estimate before setting the abacus. It gives you an independent range for checking the final result and makes place-value errors easier to detect.
+
 An estimate is a reasonableness check, not a substitute for an exact answer. Round numbers to values that are easy to work with while preserving the scale of the problem.
 
 Examples:

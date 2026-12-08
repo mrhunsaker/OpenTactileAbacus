@@ -22,6 +22,8 @@ A complement is the amount needed to reach a target. The complement of 2 to 5 is
 
 ## Why complements help on the abacus
 
+> **Warning:** A complement is the amount added or removed to reach a reference value; it is not the digit you originally intended to add or subtract. Keep the target (5 or 10) and the difference distinct while choosing the bead movements.
+
 A column has one upper bead worth five and four lower beads worth one each. If the required change cannot be made directly, an equivalent change can be made by reaching five or ten and correcting by the difference.
 
 For example:

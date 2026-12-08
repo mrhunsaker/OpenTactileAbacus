@@ -13,6 +13,8 @@ After completing this lesson, you will be able to
 
 ## Determining the Trial Divisor
 
+> **Warning:** A trial divisor is an estimate, not the final quotient digit. After multiplying it by the divisor, compare the trial product with the current dividend portion and correct it before continuing.
+
 Recall that in long division, the divisor can have more than one digit. Sometimes when dividing a wholenumber long-division problem, a quotient figure that is too high can result. To prevent this, you often use a trial divisor to estimate the quotient figure. As you know, you divide the first one or two digits of the dividend by the first digit of the divisor. For example, when dividing with a divisor such as 20, 61, or 529, you divide the first one or two digits of the dividend by the first digit of the divisor. If the second digit of the divisor is 3 or more, however, you can round off the first digit to the next number. Then use the first digit of the rounded-off number as the trial divisor.
 
 For example, the second digit in the divisor 25 is 5—which is 3 or greater. Therefore, round off the first digit 2 to 3; then use 3 as the trial divisor. When dividing with a divisor of 378, the second digit is 7—which is 3 or more. Therefore, round off the first digit 3 to 4, and use 4 as the trial divisor. When dividing 1,376, the second digit is 3. Therefore, round off the first digit 1 to 2, and use 2 as the trial divisor. Moreover, if the second digit of the divisor is 3 or more, and the first digit of that divisor is 9, round off to 10; then use 1 as the trial divisor. For instance, if the divisor is 98, the second digit is 8—which is 3 or greater. Round off the first digit 9 to 10, and use 1 as the trial divisor.

@@ -28,6 +28,8 @@ For example, if the active beads show 65 on two columns, the inactive beads show
 
 ## Representing a negative result
 
+> **Important:** A negative result has both a sign and a magnitude. The inactive-bead pattern represents the magnitude under the method taught here; infer the negative sign from the original subtraction order. Do not read inactive beads as an ordinary positive abacus number.
+
 The advanced subtraction procedure uses the inactive beads to read the magnitude of a negative result. After carrying out the borrowing and subtraction procedure taught in the following lesson, clear 1 from the units column as directed, then read the inactive beads. The inactive beads show the magnitude; the negative sign is supplied by the fact that the original subtrahend was larger than the minuend.
 
 Example:

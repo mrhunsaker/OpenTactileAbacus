@@ -14,6 +14,8 @@ The facts (3\times 7=21), (7\times3=21), (21\div3=7), and (21\div7=3) form a fac
 
 ## Properties
 
+> **Note:** The commutative property allows factors to change order, but it does not allow factors to be dropped or changed. Use properties to make a fact easier to calculate while preserving its value.
+
 - Commutative: (a\times b=b\times a).
 - Associative: ((a\times b)\times c=a\times(b\times c)).
 - Distributive: (a\times(b+c)=a\times b+a\times c).
