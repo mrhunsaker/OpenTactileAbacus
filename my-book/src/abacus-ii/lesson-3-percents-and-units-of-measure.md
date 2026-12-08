@@ -54,7 +54,8 @@ Compare your answers with those that follow:
 
 ## Using Units of Measure
 
-> **Warning:** Convert quantities to compatible units before adding, subtracting, or comparing them. For example, do not add a length in inches directly to a length in feet without converting one measurement.
+> [!WARNING]
+> Convert quantities to compatible units before adding, subtracting, or comparing them. For example, do not add a length in inches directly to a length in feet without converting one measurement.
 
 In the measurement \(6~feet,~5~inches\) \(16\) and \(5\) are quantities. Feet and inches are units of measure or just "units." When adding and subtracting measurements with units like yards, feet, inches, or degrees, minutes, seconds, divide the abacus into three sections as you did when adding and subtracting fractions. Each section contains three columns. The unit marks divide the abacus into sections. Set the quantity of the largest unit (yards or degrees) in the left section, the quantity of the next unit (feet or minutes) in the middle section, and the quantity of the smallest unit (inches or seconds) in the right section.
 
