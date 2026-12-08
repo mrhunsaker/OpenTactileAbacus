@@ -38,7 +38,8 @@ Divide the 15 of 15,836 by the 4 of 428. This gives you a second quotient figure
 
 ## Treatment of Zeros
 
-> **Important:** A zero quotient digit is a placeholder with positional value. Do not omit it merely because the current partial dividend is smaller than the divisor; omitting it shifts the remaining quotient digits.
+> [!IMPORTANT]
+> A zero quotient digit is a placeholder with positional value. Do not omit it merely because the current partial dividend is smaller than the divisor; omitting it shifts the remaining quotient digits.
 
 It is important to note the treatment of zeros whenever they occur in the middle of the divisor. Each digit in the divisor, whether it is a zero or not, must be multiplied times any quotient figure, then subtracted from the correct corresponding position in the dividend.
 
