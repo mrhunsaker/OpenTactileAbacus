@@ -1,13 +1,12 @@
-# Lesson 15: Dividing Decimals and a Series of Numbers
+# Lesson 15: Dividing Decimals
 
-Lesson 11 introduced short division of whole numbers; Lesson 12 covered long division. Lesson 13 explained when and how to use the trial divisor and upward correction in whole-number division problems. Lesson 14 explained downward correction and the treatment of zeros. This lesson explains how to divide decimals and a series of numbers. It emphasizes setting up a problem and properly placing the decimal point in the answer. Familiarizing yourself with the information in this lesson will enable you to use the abacus to divide decimals as well as a series of numbers.
+Lesson 11 introduced short division of whole numbers; Lesson 12 covered long division. Lesson 13 explained when and how to use the trial divisor and upward correction in whole-number division problems. Lesson 14 explained downward correction and the treatment of zeros. This lesson explains how to divide decimal numbers and place the decimal point in the quotient.
 
 ## Objectives
 
 After completing this lesson, you will be able to
 
 - determine where to place the decimal point when dividing decimals
-- divide a series of numbers
 
 ## Placing the Decimal Point
 
@@ -32,3 +31,21 @@ To illustrate the second variation using these digits, try dividing 4.75 by 0.25
 For the last example using these same digits, divide 475 by 0.00025. In this example, imagine two additional columns containing zeros off the right end of the abacus. As with all decimal division problems, ignore the decimal point when setting up and working the problem. Divide as if you were dividing the whole number 475 by the whole number 25. The quotient 19 appears on columns 5 and 4. Count off three columns—two for the two digits in the divisor 25, plus one more for the process of division. This brings you to the zero point. Now take the decimal points into account. The dividend 475 contains no decimal places; the divisor 0.00025 contains five decimal places. Since 0 minus 5 equals a negative 5, point off five decimal places to the right. As you can see, this takes you off the end of the abacus. Imagine that there are two more zeros off the end of the abacus. Your answer is the whole number 1,900,000.
 
 Want to work the same problem using the first unit mark from the right as your margin? Set the dividend 475 on columns 6, 5, and 4. The quotient 19 appears on columns 8 and 7. Count off three columns from the first unit mark to determine the zero point. Again, 0 minus 5 equals negative 5. So point off five decimal places to the right. Your answer is 1,900,000.
+
+
+## Practice
+
+Solve on the abacus. Estimate first, then verify each quotient by multiplication.
+
+- 1,884 ÷ 0.12
+- 9.315 ÷ 3.45
+- 202.996 ÷ 5.342
+- 241.2 ÷ 5.36
+- 1,998.1 ÷ 2.9
+- 710.1 ÷ 0.09
+
+Answers: 15,700; 2.7; 38; 45; 689; 7,890.
+
+## Summary
+
+This lesson explains decimal division, the zero-point method, and the placement of the decimal point in the quotient.
