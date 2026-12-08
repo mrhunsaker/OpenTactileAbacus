@@ -1,19 +1,17 @@
-# Pre-test: Unit 3 — Subtraction
+# Pre-test: Unit 3 — Multiplication of Whole Numbers
 
-Complete before studying Unit 3. Do not use an abacus.
+1. Solve \(4\times3\).
+2. Solve \(6\times5\).
+3. Solve \(12\times4\).
+4. Write \(3\times8\) as repeated addition.
+5. What does the 3 represent in 34 × 2: three ones or three tens?
+6. Estimate \(49\times21\).
 
-1. Solve \(9 - 4\).
-2. Solve \(15 - 8\).
-3. Solve \(42 - 20\).
-4. Solve \(53 - 7\).
-5. In \(62 - 8\), explain why a direct subtraction in the ones place is not possible using a single digit.
-6. Check \(31 - 12\) using addition.
+## Answer key
 
-## Pre-test answer key
-
-1. 5
-2. 7
-3. 22
-4. 46
-5. Eight is greater than the two ones available in the ones place; regrouping or a complement procedure is needed.
-6. \(19 + 12 = 31\)
+1. 12
+2. 30
+3. 48
+4. 8 + 8 + 8
+5. Three tens.
+6. About 1,000.
