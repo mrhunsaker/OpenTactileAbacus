@@ -60,4 +60,9 @@
 
 # Abacus II: Advanced Arithmetic
 
-- [Advanced Operations](./abacus-ii.md)
+- [Overview](./abacus-ii/overview.md)
+- [Lesson 1: Adding and Subtracting Fractions](./abacus-ii/lesson-1-adding-and-subtracting-fractions.md)
+- [Lesson 2: Multiplying and Dividing Fractions](./abacus-ii/lesson-2-multiplying-and-dividing-fractions.md)
+- [Lesson 3: Using Percents and Units of Measure](./abacus-ii/lesson-3-percents-and-units-of-measure.md)
+- [Lesson 4: Extracting Square Roots](./abacus-ii/lesson-4-extracting-square-roots.md)
+- [Lesson 5: Subtracting the Larger Number from a Smaller Number](./abacus-ii/lesson-5-subtracting-larger-from-smaller.md)
