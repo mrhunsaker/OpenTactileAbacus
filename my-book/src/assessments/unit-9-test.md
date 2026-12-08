@@ -17,5 +17,5 @@
 4. -8
 5. $8
 6. Five floors down.
-7. The ordinary Cranmer abacus displays nonnegative place-value digits; the sign is not automatically encoded by a cleared or negative bead pattern.
+7. The inactive beads show the magnitude under the advanced-subtraction procedure; the negative sign follows from the fact that the original subtrahend was larger than the minuend.
 8. Accept a correct procedure under the convention taught, with sign and magnitude stated distinctly.
