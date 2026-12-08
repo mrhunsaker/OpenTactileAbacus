@@ -6,6 +6,8 @@ You will multiply three or more whole numbers successively and explain how each 
 
 ## Procedure
 
+> **Important:** Identify whether the task is to multiply a list of factors or to evaluate a sum of products. A product of a series of factors is not the same operation as adding the factors.
+
 To calculate a product such as \(a\times b\times c\), first multiply two factors. Keep the resulting product on the abacus, then multiply it by the next factor. Continue until all factors have been used.
 
 The original Cranmer procedure may reserve working columns for intermediate products. Follow the column-positioning and hand-motion rules demonstrated in the preceding multiplication lessons; do not overwrite a factor before its product has been retained.
