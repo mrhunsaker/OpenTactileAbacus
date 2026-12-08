@@ -2,24 +2,26 @@
 
 A collection of 3D-printable tactile abacus designs supporting accessible mathematics instruction, including learners who are blind or visually impaired and students developing foundational number sense.
 
-This repository brings together the original 23-digit abacus design by **Takumi Okamoto** and the 4×9 counting abacus and 13-column abacus contributions by **Michael Ryan Hunsaker, M.Ed., Ph.D.** The separate attributions and licensing for these contributions are recorded in the [LICENSE](LICENSE) file.
+This repository modifies the original 23-digit abacus design by **Takumi Okamoto** and adds a 4×9 counting abacus and 13-column abacus contributions by **Michael Ryan Hunsaker, M.Ed., Ph.D.** The separate attributions and licensing for these contributions are recorded in the [LICENSE](LICENSE) file.
 
 ## Product Images
 
-### 23-Digit Abacus
+### 23-Digit Abacus with Lid
 
-<img src="image_for_readme/23digits.png" alt="Completed 23-digit abacus" width="400">
-<img src="image_for_readme/23digits_print.png" alt="3D-printed 23-digit abacus" width="400">
+<img src="image_for_readme/23digits_abacus.png" alt="Completed 23-digit abacus" width="400">
 
-### 4×9 Simplified Counting Abacus
+### 4×9 Simplified Counting Abacus with lid
 
 <img src="image_for_readme/9x4_abacus.png" alt="Completed 4 by 9 simplified counting abacus" width="400">
-<img src="image_for_readme/9x4_print.png" alt="3D-printed 4 by 9 simplified counting abacus" width="400">
 
-### 13-Column Cranmer-Style Abacus
+### 13-Column Cranmer-Style Abacus with lid
 
 <img src="image_for_readme/13digits_abacus.png" alt="Completed 13-column Cranmer-style abacus" width="400">
-<img src="image_for_readme/13digits_print.png" alt="3D-printed 13-column Cranmer-style abacus" width="400">
+
+### Print Comparisons
+
+<img src="image_for_readme/overall_print.png" alt="Comparison print of all abacus" width="400">
+
 
 ## Available Models
 
@@ -65,8 +67,10 @@ The repository is organized as follows:
 OpenTactileAbacus/
 ├── 3mf/
 │   ├── 13digits_abacus.3mf
-│   ├── 23digits_abacus.3mf
-│   └── 9x4_abacus.3mf
+│   ├── 23digits_abacus_left.3mf
+│   ├── 23digits_abacus_right.3mf
+│   ├── 9x4_abacus.3mf
+│   └── Overall_Profiles.3mf
 ├── LICENSE
 ├── README.md
 ├── autodesk_fusion/
@@ -78,12 +82,10 @@ OpenTactileAbacus/
 │   └── 9x4_abacus.step
 ├── image_for_readme/
 │   ├── 13digits_abacus.png
-│   ├── 13digits_print.png
-│   ├── 23digits.png
-│   ├── 23digits_print.png
+│   ├── 23digits_abacus.png
 │   ├── 9x4_abacus.png
-│   ├── 9x4_print.png
 │   └── assembly.jpg
+├── my-book/src/ (contains abacus course)
 └── stl/
     ├── 13digits_abacus.stl
     ├── 23digits_abacus_left.stl
@@ -101,7 +103,7 @@ OpenTactileAbacus/
 
 ### Tested Print Environment
 
-- **3D Printer**: Bambu Lab X1 Carbon
+- **3D Printer**: Bambu Lab P1S Carbon
 - **Other Compatible Printers**:
   - Standard FDM 3D printers with a 0.4 mm nozzle
   - Printers with a sufficient build volume
@@ -109,10 +111,7 @@ OpenTactileAbacus/
 ### Recommended File Format
 
 - **3MF File (Recommended)**: Includes print settings and supports optimized for Bambu Lab printers
-  - The included profile uses **Bambu Support For PLA/PETG as filament 2 for the support interfaces** and sets the top Z distance to `0 mm`. Map filament 2 to the specified support material and use an AMS or an equivalent multi-material setup.
-  - Do not map both filament slots to the same PLA spool without first adding a removable interface gap; the zero-gap interfaces may bond to the print-in-place parts.
 - **STL Files**: For other printers or custom slicer settings
-  - **Important (Bambu Studio)**: Set **Slice gap closing radius** (`slice_closing_radius`) to `0.02 mm` before slicing
 
 ### Recommended Settings
 
@@ -131,7 +130,7 @@ Print time and filament usage are estimates and depend on the selected model, pr
 
    <img src="image_for_readme/assembly.jpg" alt="Using a flat-head screwdriver in the hole at the bottom of a bead to release print bonds" width="400">
 
-3. Check that each bead moves along its rod.
+3. Check that each bead moves upward and downward smoothly.
 4. If a bead is tight, move it back and forth repeatedly to wear in the sliding surfaces. If it remains tight, lightly sand the rod.
 5. Make sure all beads move smoothly and provide comfortable tactile operation.
 
@@ -184,7 +183,7 @@ Contributions to this project are welcome:
 ## Credits and Authorship
 
 - **Original 23-digit abacus design:** Takumi Okamoto.
-- **4×9 simplified counting abacus and 13-column abacus designs/contributions:** Michael Ryan Hunsaker, M.Ed., Ph.D.
+- **modified 23-digits abacus, 4×9 simplified counting abacus, and 13-column abacus designs/contributions:** Michael Ryan Hunsaker, M.Ed., Ph.D.
 
 The repository contains work by both contributors. Please preserve the applicable attribution when sharing or adapting files. The [LICENSE](LICENSE) file identifies the respective copyright attribution and applies the Creative Commons Attribution 4.0 International License (CC BY 4.0) to the described contributions.
 
