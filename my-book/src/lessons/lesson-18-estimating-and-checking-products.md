@@ -14,6 +14,8 @@ If (a\times b=p), then (p\div a=b) and (p\div b=a), when the divisions are exact
 
 ## Abacus-specific checks
 
+> **Warning:** A plausible-looking bead pattern is not enough to verify a product. Check the factor placement, the alignment of each partial product, and the final product against an independent estimate.
+
 Confirm that the multiplier and multiplicand occupy the intended columns, that the working space is sufficient, and that the final product is read from the correct end. For decimal products, defer decimal placement until the whole-number multiplication is complete, then count the combined decimal places as taught in the decimal unit.
 
 ## Practice
