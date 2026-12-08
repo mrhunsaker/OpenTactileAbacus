@@ -1,25 +1,25 @@
-# Unit test: Unit 2 — Multiplication
+# Unit test: Unit 2 — Addition and Subtraction of Whole Numbers
 
-Use the abacus procedure taught in Unit 2. Show the setup and intermediate results.
+Use the abacus. Show the setup, bead movements, and any complement strategy.
 
-1. \(7 \times 6\)
-2. \(14 \times 3\)
-3. \(23 \times 4\)
-4. \(36 \times 12\)
-5. \(125 \times 8\)
-6. \(24 \times 15\)
-7. \(3.5 \times 4\)
-8. Explain how place value determines where the product is recorded.
+1. \(7+8\)
+2. \(38+27\)
+3. \(1,246+3,875\)
+4. \(13-7\)
+5. \(804-367\)
+6. \(12,345-9,753\)
+7. \(286+457-193\)
+8. Estimate item 6 and verify the exact answer by addition.
+9. Explain when an indirect addition or subtraction method is needed.
 
-## Unit 2 answer key
+## Answer key
 
-1. 42
-2. 42
-3. 92
-4. 432
-5. 1,000
-6. 360
-7. 14
-8. The explanation should correctly connect each digit/product to its place value and the positioning procedure taught in the unit.
-
----
+1. 15
+2. 65
+3. 5,121
+4. 6
+5. 437
+6. 2,592
+7. 550
+8. Approximately 2,000; 2,592 + 9,753 = 12,345.
+9. Accept a correct explanation of a direct movement being unavailable and use of a five- or ten-complement.
