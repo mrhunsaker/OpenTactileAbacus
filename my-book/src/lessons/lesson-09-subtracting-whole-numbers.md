@@ -22,7 +22,8 @@ Try working the problem 987 minus 362 on the abacus. Begin by setting 987 on col
 
 ## Indirect Method of Subtracting Whole Numbers
 
-> **Important:** When subtracting indirectly, track both parts of the compensation: the reference amount removed and the amount that must be restored. Omitting the restoration changes the difference.
+> [!IMPORTANT]
+> When subtracting indirectly, track both parts of the compensation: the reference amount removed and the amount that must be restored. Omitting the restoration changes the difference.
 
 Numbers can be subtracted by either direct or indirect means. Always begin by trying to subtract the digit directly. When you cannot do so, however, use the indirect method by clearing either a 5 or a 10. In so doing, you will subtract more than you wanted to subtract. So return the difference between the number you wanted to subtract and either 5 or 10.
 
