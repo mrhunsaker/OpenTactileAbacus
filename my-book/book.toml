@@ -2,14 +2,41 @@
 title = "Open Tactile Abacus: Learning Guide"
 authors = ["Michael Ryan Hunsaker"]
 language = "en"
+description = "A hands-on curriculum for learning how to use an abacus."
 src = "src"
+text-direction = "ltr"
+
 
 [build]
 build-dir = "book"
-create-missing = true
+create-missing = false
+use-default-preprocessors = true
 
 [output.html]
+additional-css = ["custom.css"]
 mathjax-support = true
 default-theme = "light"
 preferred-dark-theme = "navy"
+site-url = "/OpenTactileAbacus/"
+git-repository-url = "https://github.com/mrhunsaker/OpenTactileAbacus"
 smart-punctuation = true
+
+[output.html.print]
+enable = true
+page-break = true
+
+[output.html.search]
+enable = true
+limit-results = 30
+teaser-word-count = 30
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 1
+boost-paragraph = 1
+expand = true
+heading-split-level = 3
+
+[output.html.fold]
+enable = true
+level = 1
+
