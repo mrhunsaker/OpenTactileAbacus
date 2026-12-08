@@ -14,7 +14,8 @@ After completing this lesson, you will be able to
 
 ## Determining the Decimal Point
 
-> **Important:** Keep the decimal point tied to place value throughout the calculation. Estimate the size of the sum first; the estimate helps reveal a misplaced decimal point.
+> [!IMPORTANT]
+> Keep the decimal point tied to place value throughout the calculation. Estimate the size of the sum first; the estimate helps reveal a misplaced decimal point.
 
 Except for special rules of placement, adding decimals is done the same way you add whole numbers. The unit marks on the abacus represent decimal points. As explained in Lesson 1, these unit marks are the short vertical lines found after every third column when counting from right to left. First look at all the numbers being added and determine which number contains the most decimal places—that is, the most digits to the right of the decimal point. If that number has three or less decimal places, use the first unit mark from the right as the decimal point (between columns 4 and 3)—for example, 15.3, 35.78, and 4,041.912. If there are four, five, or six decimal places, use the second unit mark from the right as the decimal point (between columns 7 and 6)—for example, 1.8972, 27.56789, and 42.000275. If there are seven, eight, or nine decimal places, use the third unit mark from the right as the decimal point (between columns 10 and 9), and so forth.
 
