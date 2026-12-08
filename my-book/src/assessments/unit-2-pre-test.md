@@ -1,17 +1,19 @@
-# Pre-test: Unit 2 — Multiplication
+# Pre-test: Unit 2 — Addition and Subtraction of Whole Numbers
 
 Complete before studying Unit 2.
 
-1. Solve \(4 \times 3\).
-2. Solve \(6 \times 5\).
-3. Solve \(12 \times 4\).
-4. Write \(3 \times 8\) as repeated addition.
-5. What does the 3 represent in \(34 \times 2\): three ones or three tens?
+1. Solve \(8+7\).
+2. Solve \(34+28\).
+3. Solve \(15-8\).
+4. Solve \(62-9\).
+5. Explain one relationship between addition and subtraction.
+6. Estimate \(398+205\).
 
-## Pre-test answer key
+## Answer key
 
-1. 12
-2. 30
-3. 48
-4. \(8 + 8 + 8\) (or \(3 + 3 + 3 + 3 + 3 + 3 + 3 + 3\))
-5. Three tens
+1. 15
+2. 62
+3. 7
+4. 53
+5. They are inverse operations; addition can check subtraction and subtraction can check addition.
+6. About 600.
