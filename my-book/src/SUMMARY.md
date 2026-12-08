@@ -2,6 +2,10 @@
 
 [Introduction](./introduction.md)
 
+# Pre-Unit 1: Getting Started
+
+- [Counting and the Abacus Method](./pre-unit-1.md)
+
 # Abacus I: Foundational Arithmetic
 
 - [Unit 1: Addition](./unit-1-addition.md)
@@ -12,6 +16,10 @@
 # Abacus II: Advanced Arithmetic
 
 - [Advanced operations](./abacus-ii.md)
+
+# Assessments
+
+- [Unit Pre-Tests and Unit Tests](./unit-assessments.md)
 
 # Practice and Review
 
