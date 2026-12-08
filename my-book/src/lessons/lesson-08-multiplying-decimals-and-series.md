@@ -12,6 +12,8 @@ After completing this lesson, you will be able to
 
 ## Accurately Placing the Decimal Point When Multiplying Decimals
 
+> **Important:** Multiply as whole numbers first, then place the decimal point using the total number of decimal places in both factors. Check the result against an estimate; a misplaced point commonly changes the answer by a factor of 10, 100, or more.
+
 The procedure for multiplying decimals is exactly the same as that for multiplying whole numbers. Ignore the decimal point when setting up the problem and when doing the actual multiplication. After completing the multiplication, point off as many decimal places in the product, from right to left, as there are decimal places in the multiplier and the multiplicand combined. The terms to count off and to point off mean the same thing. However, to count off refers to whole numbers; to point off pertains to decimals.
 
 For example, suppose you multiply 4.75 times 9.3. Ignore the decimal points when setting up and working the problem. Therefore, treat the multiplier 4.75 like the whole number 475. Treat the multiplicand 9.3 as the whole number 93. Set 475 on columns 13, 12, and 11; then set 93 on columns 6 and 5. When you multiply 475 times 93, the product 44175 appears on columns 5, 4, 3, 2, and 1. Altogether, there are three decimal places: The first two decimal places are the two digits to the right of the decimal point in 4.75. The third decimal place is the one digit to the right of the decimal point in 9.3. So where do you place the decimal point in the product? Point off from right to left three decimal places in 44175. The answer is 44.175.
