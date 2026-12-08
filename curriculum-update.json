@@ -131,8 +131,7 @@
         "my-book/src/lessons/lesson-09-subtracting-whole-numbers.md"
       ],
       "new_files": [
-        "my-book/src/lessons/lesson-16-subtraction-complements-and-regrouping.md",
-        "my-book/src/lessons/lesson-17-mixed-addition-subtraction-and-checking.md"
+        "my-book/src/lessons/lesson-16-mixed-addition-subtraction-and-checking.md"
       ],
       "assessment_id": "whole-number-addition-subtraction"
     },
@@ -158,8 +157,9 @@
         "my-book/src/lessons/lesson-07-multiplying-any-number-of-digits.md"
       ],
       "new_files": [
-        "my-book/src/lessons/lesson-18-multiplication-facts-and-properties.md",
-        "my-book/src/lessons/lesson-19-estimating-and-checking-products.md"
+        "my-book/src/lessons/lesson-17-multiplication-facts-and-properties.md",
+        "my-book/src/lessons/lesson-18-estimating-and-checking-products.md",
+        "my-book/src/lessons/lesson-23-multiplying-a-series-of-numbers.md"
       ],
       "assessment_id": "whole-number-multiplication"
     },
@@ -188,8 +188,9 @@
         "my-book/src/lessons/lesson-14-downward-correction-and-zeros.md"
       ],
       "new_files": [
-        "my-book/src/lessons/lesson-20-division-facts-and-quotient-estimation.md",
-        "my-book/src/lessons/lesson-21-interpreting-and-checking-remainders.md"
+        "my-book/src/lessons/lesson-19-division-facts-and-quotient-estimation.md",
+        "my-book/src/lessons/lesson-20-interpreting-and-checking-remainders.md",
+        "my-book/src/lessons/lesson-24-dividing-a-series-of-numbers.md"
       ],
       "assessment_id": "whole-number-division"
     },
@@ -217,8 +218,8 @@
         "my-book/src/lessons/lesson-15-dividing-decimals-and-series.md"
       ],
       "new_files": [
-        "my-book/src/lessons/lesson-22-decimal-place-value-and-alignment.md",
-        "my-book/src/lessons/lesson-23-estimating-and-checking-decimal-results.md"
+        "my-book/src/lessons/lesson-21-decimal-place-value-and-alignment.md",
+        "my-book/src/lessons/lesson-22-estimating-and-checking-decimal-results.md"
       ],
       "assessment_id": "decimal-arithmetic"
     },
@@ -365,14 +366,24 @@
       }
     ],
     "legacy_assessment_mapping": {
-      "unit-1-pre-test.md": "Replace/revise as foundations pre-test or whole-number addition/subtraction pre-test after a content audit.",
-      "unit-1-test.md": "Revise for whole-number addition and subtraction.",
-      "unit-2-pre-test.md": "Revise for whole-number multiplication.",
-      "unit-2-test.md": "Revise for whole-number multiplication.",
-      "unit-3-pre-test.md": "Revise for whole-number division or retain as a diagnostic after checking its questions.",
-      "unit-3-test.md": "Revise for whole-number division.",
-      "unit-4-pre-test.md": "Repurpose for decimal arithmetic after checking content.",
-      "unit-4-test.md": "Repurpose for decimal arithmetic after checking content."
+      "unit-1-pre-test.md": "Now assesses Abacus Foundations and Number Sense.",
+      "unit-1-test.md": "Now assesses Abacus Foundations and Number Sense.",
+      "unit-2-pre-test.md": "Now assesses whole-number addition and subtraction.",
+      "unit-2-test.md": "Now assesses whole-number addition and subtraction.",
+      "unit-3-pre-test.md": "Now assesses whole-number multiplication.",
+      "unit-3-test.md": "Now assesses whole-number multiplication.",
+      "unit-4-pre-test.md": "Now assesses whole-number division.",
+      "unit-4-test.md": "Now assesses whole-number division.",
+      "unit-5-pre-test.md": "New diagnostic for decimal arithmetic and money.",
+      "unit-5-test.md": "New summative assessment for decimal arithmetic and money.",
+      "unit-6-pre-test.md": "New diagnostic for fractions.",
+      "unit-6-test.md": "New summative assessment for fractions.",
+      "unit-7-pre-test.md": "New diagnostic for ratios, percentages, and measurement.",
+      "unit-7-test.md": "New summative assessment for ratios, percentages, and measurement.",
+      "unit-8-pre-test.md": "New diagnostic for powers and roots.",
+      "unit-8-test.md": "New summative assessment for powers and roots.",
+      "unit-9-pre-test.md": "New diagnostic for signed numbers and advanced subtraction.",
+      "unit-9-test.md": "New summative assessment for signed numbers and advanced subtraction."
     },
     "new_assessment_files": [
       "my-book/src/assessments/unit-5-pre-test.md",
@@ -384,7 +395,12 @@
       "my-book/src/assessments/unit-8-pre-test.md",
       "my-book/src/assessments/unit-8-test.md",
       "my-book/src/assessments/unit-9-pre-test.md",
-      "my-book/src/assessments/unit-9-test.md"
+      "my-book/src/assessments/unit-9-test.md",
+      "my-book/src/assessments/checkpoint-after-unit-2.md",
+      "my-book/src/assessments/checkpoint-after-unit-4.md",
+      "my-book/src/assessments/checkpoint-after-unit-5.md",
+      "my-book/src/assessments/checkpoint-after-unit-7.md",
+      "my-book/src/assessments/checkpoint-after-unit-9.md"
     ]
   },
   "original_file_inventory": [
@@ -432,12 +448,68 @@
     "my-book/src/practice/independent-mastery-check.md"
   ],
   "implementation_notes": [
-    "The manifest is a design and reconstruction record; it is not a byte-for-byte backup of the original Markdown source files.",
-    "Prefer preserving original lesson paths and content where practical; use SUMMARY.md ordering to establish the new sequence.",
-    "Where a legacy lesson mixes a whole-number operation with decimals or a second topic, create clearly scoped bridge pages or split the source lesson only after auditing its headings and internal links.",
-    "Do not invent or silently repair unclear mathematical procedures; flag them for author review.",
-    "Audit the legacy Lesson 14 file because the repository tree reports a one-byte file, which may indicate that the expected lesson body is missing.",
-    "Run mdbook build and inspect all internal links after editing; do not claim a successful build unless it is actually run."
+    "curriculum-update.json is a design and reconstruction manifest, not a byte-for-byte backup of the original Markdown source files.",
+    "Original lesson paths are preserved wherever practical; the new SUMMARY.md establishes the prerequisite-based order.",
+    "Lesson 14 was restored from the combined legacy division source. The original file was effectively empty.",
+    "Lessons on multiplication and division of a series of numbers were separated from decimal arithmetic.",
+    "Negative-number instruction now explains the Cranmer abacus active/inactive bead complement convention used by the existing advanced-subtraction lesson.",
+    "Do not claim mdBook build success until an actual build has been run."
   ],
-  "status": "baseline_manifest_created_before_curriculum_edits"
+  "status": "implemented_pending_build_validation",
+  "implementation_log": {
+    "manifest_created_first": true,
+    "manifest_commit_preceded_curriculum_edits": true,
+    "branch": "curriculum-logical-sequence",
+    "summary_reorganized": true,
+    "units_implemented": 9,
+    "pretests_placed_before_instruction": true,
+    "cumulative_checkpoints_after_units": [
+      2,
+      4,
+      5,
+      7,
+      9
+    ],
+    "legacy_division_source_repaired": {
+      "source_file": "my-book/src/lessons/lesson-15-dividing-decimals-and-series.md",
+      "issue": "The source file contained the content for Lessons 13, 14, and 15 in sequence, while the separate Lesson 14 file was one byte.",
+      "resolution": "Restored Lesson 14 into its own file, retained Lesson 13 in its own file, and separated Lesson 15 decimal division content."
+    },
+    "series_topics_split": {
+      "multiplication": "my-book/src/lessons/lesson-23-multiplying-a-series-of-numbers.md",
+      "division": "my-book/src/lessons/lesson-24-dividing-a-series-of-numbers.md"
+    },
+    "new_foundation_and_support_lessons": [
+      "my-book/src/foundations/place-value-and-number-composition.md",
+      "my-book/src/foundations/five-and-ten-complements.md",
+      "my-book/src/foundations/estimation-and-checking.md",
+      "my-book/src/lessons/lesson-16-mixed-addition-subtraction-and-checking.md",
+      "my-book/src/lessons/lesson-17-multiplication-facts-and-properties.md",
+      "my-book/src/lessons/lesson-18-estimating-and-checking-products.md",
+      "my-book/src/lessons/lesson-19-division-facts-and-quotient-estimation.md",
+      "my-book/src/lessons/lesson-20-interpreting-and-checking-remainders.md",
+      "my-book/src/lessons/lesson-21-decimal-place-value-and-alignment.md",
+      "my-book/src/lessons/lesson-22-estimating-and-checking-decimal-results.md",
+      "my-book/src/abacus-ii/lesson-6-fraction-foundations-equivalence-and-simplification.md",
+      "my-book/src/abacus-ii/lesson-7-comparing-fractions-and-common-denominators.md",
+      "my-book/src/abacus-ii/lesson-8-ratios-and-proportions.md",
+      "my-book/src/abacus-ii/lesson-9-powers-squares-and-perfect-squares.md",
+      "my-book/src/abacus-ii/lesson-10-estimating-and-checking-square-roots.md",
+      "my-book/src/abacus-ii/lesson-11-positive-and-negative-numbers.md",
+      "my-book/src/abacus-ii/lesson-12-signed-number-applications.md",
+      "my-book/src/lessons/lesson-23-multiplying-a-series-of-numbers.md",
+      "my-book/src/lessons/lesson-24-dividing-a-series-of-numbers.md"
+    ],
+    "assessment_guidance_updated": true,
+    "cumulative_exit_assessment_updated": true,
+    "introduction_updated": true,
+    "abacus_ii_overview_updated": true,
+    "obvious_terminology_typo_fixed": "Lesson 1 now correctly says 'clear' rather than 'dear'.",
+    "validation": {
+      "json_parsed_successfully": true,
+      "summary_links_checked": 76,
+      "missing_summary_targets": 0,
+      "mdbook_build": "not yet run"
+    }
+  }
 }
