@@ -101,7 +101,8 @@ Compare your answers with those that follow:
 
 ## Extracting the Square Root of a Number That Is Not a Perfect Square
 
-> **Warning:** A non-perfect square does not have an integer square root. State whether the answer is an estimate or a decimal approximation, and check the bounds by squaring the neighboring values.
+> [!WARNING]
+> A non-perfect square does not have an integer square root. State whether the answer is an estimate or a decimal approximation, and check the bounds by squaring the neighboring values.
 
 Most numbers are not perfect squares. This section describes how to find their square roots. Extract the square root of \(55\) and carry the root out to two decimal places. To do so, leave one group of two zeros each for each decimal place you intend to carry the root—in this case, two groups. You will be extracting the square root of \(55.0000\).
 
