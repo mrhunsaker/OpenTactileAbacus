@@ -13,4 +13,8 @@
 
 - [Advanced operations](./abacus-ii.md)
 
+# Practice and Review
+
+- [Cumulative Practice and Problem Sets](./practice-and-review.md)
+
 
