@@ -10,6 +10,8 @@ After completing this lesson, you will be able to
 
 ## Direct Versus Indirect Addition
 
+> **Important:** Try the direct move first. If it is unavailable, use a complement to five or ten and compensate by clearing the difference. Do not perform the reference-value move without the compensating subtraction.
+
 As indicated in Lesson 1, numbers can be added on the abacus either directly or indirectly. Except for 5, every digit from 1 to 9 can be added in three different ways, one direct way and two indirect ways. The digit 5, however, can only be added in two ways: one direct and one indirect. Only one of these ways can be used any given time. To determine which method to use, first see if the digit can be added directly. If it cannot, such as with 4 plus 1 and 9 plus 1, apply the appropriate indirect method of addition. That is, set either a 5 or a 10; then subtract the difference between the number that you wanted to add and either 5 or 10. 
 
 To summarize: Always try to add a number by direct means first. If a number cannot be added directly, then set it indirectly. This is done in one of two ways: either by setting 5 and clearing the appropriate difference, or by setting 10 and clearing the appropriate difference.
